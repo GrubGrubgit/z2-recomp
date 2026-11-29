@@ -36,6 +36,10 @@ echo "== pass 2: final lift (cross-bank) =="
 python3 gen_bank.py "$W/prg5_auto.s" "$INFO/prg5_auto.info" 5 build/bank5.snip build/bank5.c 9C99-9D11 8276-827D 82B5-82B8 $AM > /dev/null
 python3 gen_bank.py "$W/prg6_auto.s" "$INFO/prg6_auto.info" 6 build/bank6.snip build/bank6.c $AM > /dev/null
 python3 gen_bank.py "$W/prg7_auto.s" "$INFO/prg7_auto.info" 7 build/bank7.snip build/bank7.c D382-D397 FDF0-FEA4 D6D6-D6D8 EF19-EF45 D7B0-D7DE FFFA-FFFF $AM > /dev/null
+if [ "$VARIANT" = "redux" ]; then
+  echo "== trampoline patch (redux only) =="
+  python3 patch_trampoline.py build/bank5.c build/bank6.c
+fi
 echo "== combine + build =="
 mkdir -p build/eng
 python3 - <<'PYEOF'
