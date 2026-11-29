@@ -30,7 +30,7 @@ for fn in ("b6_entry_B780", "b6_entry_B7EF", "b6_entry_B81F", "b6_entry_B870"):
     assert ("static void __attribute__((used)) %s(void)" % fn) in b6, "missing %s in %s" % (fn, P6)
 assert b6.count("static void __attribute__((used)) b6_entry_B7E3(void)") == 1, "B7E3 def"
 src5 = open(P5).read()
-for fn in ("b5_entry_B699", "b5_entry_B47F"):
+for fn in ("b5_entry_B699", "b5_entry_B47F", "b5_entry_B44B", "b5_entry_B42C"):
     assert src5.count("static void __attribute__((used)) %s(void)" % fn) == 1, "missing %s in %s" % (fn, P5)
 # --- 1a. cross-bank protos for the four bank6 helpers ---
 proto_anchor = "static void b5_entry_B599(void);"
@@ -69,7 +69,7 @@ open(P5, "w").write(src5)
 # --- 2a. bank6.c: protos for the bank5 T2 continuations ---
 fproto_anchor = "static void b7_entry_FFC9(void);"
 assert b6.count(fproto_anchor) == 1, "FFC9 proto anchor count=%d" % b6.count(fproto_anchor)
-b6 = b6.replace(fproto_anchor, "static void b5_entry_B699(void);\nstatic void b5_entry_B47F(void);\n" + fproto_anchor)
+b6 = b6.replace(fproto_anchor, "static void b5_entry_B699(void);\nstatic void b5_entry_B47F(void);\nstatic void b5_entry_B44B(void);\nstatic void b5_entry_B42C(void);\n" + fproto_anchor)
 # --- 2b. B7E3 tail: inner protocol ---
 old_inner = """nmi_pc = 0xB7E7;
 nmi_poll("b6_entry_B7E3");
@@ -85,10 +85,10 @@ b6_entry_B7E7();
   nmi_pc = _tgt;
   switch (_tgt) {
   case 0xB699: b5_entry_B699(); break;
-  case 0xB47F: b5_entry_B47F(); break;
+  case 0xB47F: b5_entry_B47F(); break;\n  case 0xB44B: b5_entry_B44B(); break;\n  case 0xB42C: b5_entry_B42C(); break;
   default: engine_trap("tramp-T2"); break;
   } }
 return;"""
 b6 = b6.replace(old_inner, new_inner)
 open(P6, "w").write(b6)
-print("patch_trampoline: outer B599 + inner B7E3 modeled (T2=B699/B47F, rest trap)")
+print("patch_trampoline: outer B599 + inner B7E3 modeled (T2=B699/B47F/B44B/B42C, rest trap)")
