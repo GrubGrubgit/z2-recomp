@@ -4,7 +4,7 @@
 #include <setjmp.h>
 #include <signal.h>
 #include <unistd.h>
-/* engine_main.c -- Zelda II pilot engine driver (banks 5+6+7, base variant).
+/* engine_main.c -- Z2 pilot engine driver (banks 5+6+7, base variant).
    Appended INSIDE the combined TU (sees runtime.h globals). */
 static void b7_entry_C000(void);
 static void b7_entry_C07B(void);

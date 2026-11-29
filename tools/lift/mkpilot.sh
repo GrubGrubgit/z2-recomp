@@ -1,6 +1,6 @@
 #!/bin/sh
-# mkpilot.sh -- Zelda II static-lift pilot: banks 5+6+7 -> combined engine.
-# Base variant by default; VARIANT=redux ROM=.../zelda-2-redux-v3.nes for Redux.
+# mkpilot.sh -- Z2 static-lift pilot: banks 5+6+7 -> combined engine.
+# Base variant by default; VARIANT=redux ROM=.../z2-redux-v3.nes for Redux.
 # Run from tools/lift/ (outputs to build/, build/eng/).
 # Requires the disasm repo alongside (../../.. layout: def7cmrvqe/z2-disasm).
 set -e

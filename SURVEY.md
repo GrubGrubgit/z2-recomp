@@ -1,4 +1,4 @@
-# Zelda II -- static survey
+# Z2 -- static survey
 
 Static sweep of the unseeded disassembly (analyze coverage + bottleneck
 grep per bank .s). Base first, Redux compared after.

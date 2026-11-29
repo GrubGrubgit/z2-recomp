@@ -1,4 +1,4 @@
-# Zelda II -- text tables (layout for lift)
+# Z2 -- text tables (layout for lift)
 
 All facts below verified against our own ROM bytes; the community
 disassembly was used only as a structural guide (table addresses).
@@ -43,7 +43,7 @@ matching string lengths. `$B000` words ascend `$A788 ... $A9C4`.
   command streams: status-bar titles, palette sets, Game-Over
   screen (`$C04F -> $8000`), continue/save tile maps (`$C04D`).
 - Status-bar stream at `$D0D1` referenced from `$C04B`.
-- Title bytes `LEGEND OF ZELDA2` live at the very end of fixed
+- Title-screen text bytes live at the very end of fixed
   bank (before vectors) in encoded form.
 
 ## 5. Lift notes

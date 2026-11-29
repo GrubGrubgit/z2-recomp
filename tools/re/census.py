@@ -1,7 +1,7 @@
 import sys, hashlib, math
 from collections import Counter
 W = "/data/data/com.termux/files/home/storage/AiAgent/def7cmrvqe/work/roms-new/"
-ROMS = {"z2": W + "zelda-ii-usa.nes", "z2-redux": W + "zelda-2-redux-v3.nes"}
+ROMS = {"z2": W + "z2-usa.nes", "z2-redux": W + "z2-redux-v3.nes"}
 def split(rom):
     d = open(rom, "rb").read()
     assert d[:4] == bytes([0x4E, 0x45, 0x53, 0x1A]), rom

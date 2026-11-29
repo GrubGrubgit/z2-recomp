@@ -1,8 +1,8 @@
-# Zelda II - The Adventure of Link (USA) - reverse-engineering notes
+# Z2 (USA) - reverse-engineering notes
 
 Device-local RE supporting the static recompilation. Sources:
-../work/roms-new/zelda-ii-usa.nes (262160B, crc32 e3c788b0, MMC1 +
-battery, PRG 8x16KB + CHR 16x8KB) + zelda-2-redux-v3.nes (262160B,
+../work/roms-new/z2-usa.nes (262160B, crc32 e3c788b0, MMC1 +
+battery, PRG 8x16KB + CHR 16x8KB) + z2-redux-v3.nes (262160B,
 crc32 c9dbe1e2) + ../z2-disasm (both ROM-PARITY-OK, unseeded).
 Vectors (both): NMI $C07B, RESET $FF70, IRQ $FFF0.
 

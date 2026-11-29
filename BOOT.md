@@ -1,4 +1,4 @@
-# Zelda II -- boot tape (ground truth)
+# Z2 -- boot tape (ground truth)
 
 Headless tracer: `../z2-disasm/tools/trace/z2trace` (C, adapted from
 the JTS MMC1 tracer: same 8x16K PRG mapper-1 core + 8KB battery SRAM

@@ -1,4 +1,4 @@
-# Zelda II -- dispatch model (RTS/dispatch check)
+# Z2 -- dispatch model (RTS/dispatch check)
 
 No computed `JMP` exists in auto-decoded code because dispatch is
 zero-page-vectored: `JMP ($000E)` / `JMP ($0002)`. The lift must

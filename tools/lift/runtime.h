@@ -1,6 +1,6 @@
 #ifndef LIFT_RUNTIME_H
 #define LIFT_RUNTIME_H
-// Runtime shim for lifted Zelda II code.
+// Runtime shim for lifted Z2 code.
 // CPU state + memory map (RAM, SRAM battery, PRG images, pad MMIO with split ports).
 // G4: PPU model mirroring the tracer (vram, palette, addr latch, OAM,
 // scroll, reg2000, CHR bank regs). $2002 bit7 toggles on a read counter
