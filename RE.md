@@ -16,9 +16,14 @@ tracer/parity loop like the other games.
 
 Same 8-bank layout, identical vectors, identical header. PRG diff 8.7%
 (11391B of 131072), CHR diff 32% (41874B, Redux graphics refresh).
-Discovery coverage matches within 1pp per bank, so one pipeline +
-one lift strategy serves both; variant differences get conditional
-handling at lift time if they materialize.
+Per-bank PRG diff (base vs Redux, bytes of 16384):
+b0 1340 (8.2), b1 16, b2 17, b3 4282 (26.1, dialog rewrite),
+b4 217 (1.3), b5 1542 (9.4), b6 3721 (22.7, sound/antilag),
+b7 256 (1.6, NMI/sound micro-patches).
+Micro-diffs sit in object tables ($80xx) and NMI paths; all 56
+dispatch sites + all clean-table extents are byte-identical, so one
+lift strategy serves both, with per-region blobs (bank-3 strings,
+bank-6 sound) handled conditionally. See TEXT.md.
 
 ## 2. Bank inventory (2026-11-29, census + static survey)
 
@@ -50,8 +55,13 @@ Suggested SRAM-cart validation once the cart model exists: fill slot 1
 in-game to a known state, power-cycle (fresh spawn), bytes $6000-$7FFF
 identical; then native-parity the save/load paths through the tracer.
 
-## NEXT
+## NEXT (first three DONE 2026-11-29 -- see docs below)
 
-- RTS-trampoline/dispatch check against the reference map.
-- boot tape: RESET->NMI path, bank traffic, first SRAM writes.
-- text-table layout (menus/dialogue) from the reference variables.
+- DISPATCH.md: dispatch model + 56-site surface (JSR $D385/D382 +
+  inline word table + JMP ($000E); 6 overlap sites; bank-local
+  SRAM-vector sites; b3 JMP ($0002) dialog table).
+- BOOT.md: boot tape (RESET $FF70 -> PowerON -> title loop;
+  NMI/2fr steady state; SRAM init $7400-$776B; tracer + stubs).
+- TEXT.md: bank-3 dialog layout + encoding stats + Redux rewrite.
+- NEXT: static lift (gen_bank/lift per bank, tentries from DISPATCH
+  tables), engine bring-up, variant-conditional blobs.
