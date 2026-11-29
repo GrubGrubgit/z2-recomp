@@ -73,7 +73,7 @@ static void dump_snap(int fr) {
     for (i = 38; i < 64; i++) ftr[i] = 0;
     ftr[38]=(uint8_t)(nmi_pc&0xFF); ftr[39]=(uint8_t)(nmi_pc>>8);
     ftr[40]=A; ftr[41]=X; ftr[42]=Y; ftr[43]=S; ftr[44]=P;
-    ftr[45]=(uint8_t)(swbank-prg[0]); ftr[46]=(uint8_t)(fr&0xFF); ftr[47]=(uint8_t)((fr>>8)&0xFF);
+    ftr[45]=(uint8_t)((swbank-prg[0])>>14); ftr[46]=(uint8_t)(fr&0xFF); ftr[47]=(uint8_t)((fr>>8)&0xFF);
     fwrite(ftr, 1, 64, snapf);
 }
 static int nmi_seen;
