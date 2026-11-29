@@ -2,7 +2,7 @@
 # mkpilot.sh -- Zelda II static-lift pilot: banks 5+6+7 -> combined engine.
 # Base variant by default; VARIANT=redux ROM=.../zelda-2-redux-v3.nes for Redux.
 # Run from tools/lift/ (outputs to build/, build/eng/).
-# Requires the disasm repo alongside (../../.. layout: def7cmrvqe/zelda2-disasm).
+# Requires the disasm repo alongside (../../.. layout: def7cmrvqe/z2-disasm).
 set -e
 cd "$(dirname "$0")"
 VARIANT="${VARIANT:-base}"
@@ -14,10 +14,10 @@ else
   DTAB="dtab-base.txt"
 fi
 ROOT="$(cd ../../.. && pwd)"
-DIS="$ROOT/zelda2-disasm"
-W="$ROOT/work/banks-zelda2$SUF"
+DIS="$ROOT/z2-disasm"
+W="$ROOT/work/banks-z2$SUF"
 if [ "$VARIANT" = "redux" ]; then
-  INFO="$DIS/info-zelda2-redux"
+  INFO="$DIS/info-z2-redux"
 else
   INFO="$DIS/info"
 fi

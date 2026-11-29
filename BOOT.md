@@ -1,6 +1,6 @@
 # Zelda II -- boot tape (ground truth)
 
-Headless tracer: `../zelda2-disasm/tools/trace/z2trace` (C, adapted from
+Headless tracer: `../z2-disasm/tools/trace/z2trace` (C, adapted from
 the JTS MMC1 tracer: same 8x16K PRG mapper-1 core + 8KB battery SRAM
 at $6000-7FFF + $2002 stub returning bit6 in vblank when $2001.3/4 set
 -- needed: bank5 `$A73D` spins `BIT $2002 / BVC` waiting sprite-0 hit).

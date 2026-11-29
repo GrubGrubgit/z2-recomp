@@ -1,7 +1,7 @@
 # Zelda II - The Adventure of Link (USA) -- static recompilation repo
 
 Portable higher-level (C) recompilation of Zelda II (USA, NES, MMC1
-with battery SRAM). Input: the verified disassembly in ../zelda2-disasm
+with battery SRAM). Input: the verified disassembly in ../z2-disasm
 (plus ../work/roms-new assets). No ROMs or copyrighted bytes are committed
 here -- only original code.
 
