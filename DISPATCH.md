@@ -94,8 +94,8 @@ Index `(EnemyID-$0A)*2`, ROM table at `$B44E`
 (`Pointer_table_for_Dialog_Conditions`, statically enumerable;
 25 entries at B44E-B47E; first words
 `B5B9 B5B9 B5C7 B4A3 B4EE B518 ...`, identical in Redux).
-Table `$B493` (`Set text pointer according to Townfolk type`) feeds
-`$0002/$0003` the same way. See TEXT.md.
+The R5 routine loads B44E inline `$B493` LDA table,y -> STA `$0002/$0003`
+and falls into the `$B4A0` jump. See TEXT.md.
 
 ## 6. Lift recipe (per switchable bank + bank7)
 
