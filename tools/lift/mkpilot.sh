@@ -1,0 +1,55 @@
+#!/bin/sh
+# mkpilot.sh -- Zelda II static-lift pilot: banks 5+6+7 -> combined engine.
+# Base variant by default; VARIANT=redux ROM=.../zelda-2-redux-v3.nes for Redux.
+# Run from tools/lift/ (outputs to build/, build/eng/).
+# Requires the disasm repo alongside (../../.. layout: def7cmrvqe/zelda2-disasm).
+set -e
+cd "$(dirname "$0")"
+VARIANT="${VARIANT:-base}"
+if [ "$VARIANT" = "redux" ]; then
+  SUF="-redux"
+  DTAB="dtab-redux.txt"
+else
+  SUF=""
+  DTAB="dtab-base.txt"
+fi
+ROOT="$(cd ../../.. && pwd)"
+DIS="$ROOT/zelda2-disasm"
+W="$ROOT/work/banks-zelda2$SUF"
+if [ "$VARIANT" = "redux" ]; then
+  INFO="$DIS/info-zelda2-redux"
+else
+  INFO="$DIS/info"
+fi
+if [ ! -f "$W/prg5_auto.s" ]; then
+  echo "missing $W/prg5_auto.s; run the disasm rebuild.sh first"
+  exit 1
+fi
+AM="ADDRMAP:build/addrmap.txt PROV:build/prov.txt DTAB:$DTAB"
+echo "== pass 1: snips (no cross-bank) =="
+python3 gen_bank.py "$W/prg5_auto.s" "$INFO/prg5_auto.info" 5 build/bank5.snip build/bank5.c 9C99-9D11 8276-827D 82B5-82B8 "DTAB:$DTAB" > /dev/null
+python3 gen_bank.py "$W/prg6_auto.s" "$INFO/prg6_auto.info" 6 build/bank6.snip build/bank6.c "DTAB:$DTAB" > /dev/null
+python3 gen_bank.py "$W/prg7_auto.s" "$INFO/prg7_auto.info" 7 build/bank7.snip build/bank7.c D382-D397 FDF0-FEA4 D6D6-D6D8 EF19-EF45 D7B0-D7DE FFFA-FFFF "DTAB:$DTAB" > /dev/null
+echo "== addrmap/prov =="
+python3 gen_addr.py build/addrmap.txt build/prov.txt build/bank5.snip 5 build/bank6.snip 6 build/bank7.snip 7
+echo "== pass 2: final lift (cross-bank) =="
+python3 gen_bank.py "$W/prg5_auto.s" "$INFO/prg5_auto.info" 5 build/bank5.snip build/bank5.c 9C99-9D11 8276-827D 82B5-82B8 $AM > /dev/null
+python3 gen_bank.py "$W/prg6_auto.s" "$INFO/prg6_auto.info" 6 build/bank6.snip build/bank6.c $AM > /dev/null
+python3 gen_bank.py "$W/prg7_auto.s" "$INFO/prg7_auto.info" 7 build/bank7.snip build/bank7.c D382-D397 FDF0-FEA4 D6D6-D6D8 EF19-EF45 D7B0-D7DE FFFA-FFFF $AM > /dev/null
+echo "== combine + build =="
+mkdir -p build/eng
+python3 - <<'PYEOF'
+import os
+L = os.path.join(os.getcwd(), "build")
+def body(p):
+    return open(os.path.join(L, p)).read().replace('#include "runtime.h"', '')
+out = '#include "runtime.h"\nstatic void engine_trap(const char *site);\n'
+for p in ["bank5.c", "bank6.c", "bank7.c"]:
+    out += body(p) + "\n"
+out += open("../engine/engine_main.c").read()
+out = out.replace("__builtin_trap();", "engine_trap(__func__);")
+open(os.path.join(L, "eng", "combined_run.c"), "w").write(out)
+print("combined bytes:", len(out))
+PYEOF
+${CC:-cc} -O0 -I. build/eng/combined_run.c -o build/eng/eng_run
+echo "OK: build/eng/eng_run"
