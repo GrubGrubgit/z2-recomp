@@ -1,24 +1,33 @@
 # Z2 (USA) -- static recompilation repo
 
-Portable higher-level (C) recompilation of Z2 (USA, NES, MMC1
-with battery SRAM). Input: the verified disassembly in ../z2-disasm
-(plus ../work/roms-new assets). No ROMs or copyrighted bytes are committed
-here -- only original code.
+Portable higher-level (C) recompilation of Z2 (USA, NES, MMC1 with battery
+SRAM). Input: the verified disassembly in ../z2-disasm (plus
+../work/roms-new assets). No ROMs or copyrighted bytes are committed here
+-- only original code.
 
-Two variants supported: base game + Redux v3.0 (Antilag main file).
-Same 8-bank layout and vectors; PRG differs ~9%, CHR ~32%.
+Two variants: base game + Redux v3.0 (Antilag main file). Same 8-bank
+layout and vectors; PRG differs about 9 percent, CHR about 32 percent.
 
-Pipeline (seeded from jts-recomp, same mechanism):
-- tools/trace/trace ROM OUTFILE FRAMES: headless 6502+MMC1 tracer, logs PC + PRG bank;
-- tools/lift/survey.py BANK BANKSDIR INFODIR: static coverage/blocker survey of bank .s + .info;
-- tools/lift/gen_bank.py + lift.py: slice a bank .s into kept groups, lift to portable C in gen/;
-- tools/lift make test: pipeline self-tests on fixtures (incl. ROM loader sanity vs reset stub).
+Status (2026-11-30, handoff-ready): banks 0/1/5/6/7 lifted, all smoke tapes
+traps=0 (see HANDOFF.md). Banks 2/3/4 DTAB-listed but never executed in
+35k frames (no palace/town reached) -- trap-driven on first hit.
 
-Status: scaffold + survey (2026-11-29). Both ROMs are ROM-PARITY-OK;
-lift not started. Reference (read-only, session home, never vendored):
-z2disassembly (Trax, via FiendsOfTheElements) -- labels/RAM map guide
-the lift; lifted C is written original.
+Layout:
+- tools/lift/mkpilot.sh -- full lift (VARIANT=redux for Redux), auto-runs
+  patch_trampoline.py + patch_manual.py, outputs build/eng/eng_run.
+- gen/bank*.c -- committed lifted C (primary rebuilds without lifting).
+- build/engine/combined.c -- committed linked TU (force-added, FQ precedent).
+- tapes/z2_*.tape -- 10 regression tapes (3.3KB).
+- tools/engine/parity_check.py -- engine vs tracer snap compare (4160B rec).
+- HANDOFF.md -- full lift history, entry points, VEC/ADDRMAP, smoke,
+  known issues. BOOT/DISPATCH/SURVEY/TEXT/RE.md -- reference docs.
+- src/main.c -- stale scaffold hello (pre-lift, kept for make test).
 
-SRAM note for the engine session: this game REALLY uses its battery RAM
-($6000-$7FFF heavily, esp. from fixed bank 7). Section 3 of RE.md maps
-the save/load routines + labels to base the proper-SRAM-cart work on.
+Build:
+  cd tools/lift && VARIANT=redux sh mkpilot.sh   # needs ../work banks
+  ./build/eng/eng_run ROM TAPE FRAMES
+Or from committed sources:
+  cc -O0 -Itools/lift build/engine/combined.c -o ~/z2verify/eng_run
+
+Docs: HANDOFF.md is authoritative for this round. RE.md section 3 maps the
+SRAM save/load routines; DISPATCH.md covers the D385/D382 model.

@@ -46,6 +46,8 @@ if [ "$VARIANT" = "redux" ]; then
   echo "== trampoline patch (redux only) =="
   python3 patch_trampoline.py build/bank5.c build/bank6.c
 fi
+echo "== manual patches (SRAM+EB20+82F9) =="
+python3 patch_manual.py
 echo "== combine + build =="
 mkdir -p build/eng
 python3 - <<'PYEOF'
