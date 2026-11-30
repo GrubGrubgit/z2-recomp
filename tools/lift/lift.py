@@ -329,6 +329,10 @@ def xresolve(lbl):
         return None
     hits = [(b, n) for ((aa, b), n) in amap.items() if aa == a]
     if not hits: return None
+    if len(hits)>1:
+        pref=[h for h in hits if h[1].startswith('entry_')]
+        if len(pref)==1:
+            return pref[0]
     assert len(hits) == 1, 'ambiguous addrmap addr: ' + lbl
     return hits[0]
 KILGAP = set(['$02','$12','$22','$32','$42','$52','$62','$72','$92','$B2','$D2','$F2'])
