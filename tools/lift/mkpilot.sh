@@ -33,7 +33,7 @@ python3 gen_bank.py "$W/prg0_auto.s" "$INFO/prg0_auto.info" 0 build/bank0.snip b
 python3 gen_bank.py "$W/prg1_auto.s" "$INFO/prg1_auto.info" 1 build/bank1.snip build/bank1.c 8356-8356 864B-864B 83A1-83A1 "DTAB:$DTAB" "VEC:$VEC" > /dev/null
 python3 gen_bank.py "$W/prg5_auto.s" "$INFO/prg5_auto.info" 5 build/bank5.snip build/bank5.c 9C99-9D11 8276-827D 82B5-82B8 "DTAB:$DTAB" > /dev/null
 python3 gen_bank.py "$W/prg6_auto.s" "$INFO/prg6_auto.info" 6 build/bank6.snip build/bank6.c "DTAB:$DTAB" > /dev/null
-python3 gen_bank.py "$W/prg7_auto.s" "$INFO/prg7_auto.info" 7 build/bank7.snip build/bank7.c D382-D397 FDF0-FEA4 EF19-EF45 D7B0-D7DE FFFA-FFFF "DTAB:$DTAB" "VEC:$VEC" > /dev/null
+python3 gen_bank.py "$W/prg7_auto.s" "$INFO/prg7_auto.info" 7 build/bank7.snip build/bank7.c D382-D397 FDF0-FEA4 D7B0-D7DE FFFA-FFFF "DTAB:$DTAB" "VEC:$VEC" > /dev/null
 echo "== addrmap/prov =="
 python3 gen_addr.py build/addrmap.txt build/prov.txt build/bank0.snip 0 build/bank1.snip 1 build/bank5.snip 5 build/bank6.snip 6 build/bank7.snip 7
 echo "== pass 2: final lift (cross-bank) =="
@@ -41,7 +41,7 @@ python3 gen_bank.py "$W/prg0_auto.s" "$INFO/prg0_auto.info" 0 build/bank0.snip b
 python3 gen_bank.py "$W/prg1_auto.s" "$INFO/prg1_auto.info" 1 build/bank1.snip build/bank1.c 8356-8356 864B-864B 83A1-83A1 $AM "VEC:$VEC" > /dev/null
 python3 gen_bank.py "$W/prg5_auto.s" "$INFO/prg5_auto.info" 5 build/bank5.snip build/bank5.c 9C99-9D11 8276-827D 82B5-82B8 $AM > /dev/null
 python3 gen_bank.py "$W/prg6_auto.s" "$INFO/prg6_auto.info" 6 build/bank6.snip build/bank6.c $AM > /dev/null
-python3 gen_bank.py "$W/prg7_auto.s" "$INFO/prg7_auto.info" 7 build/bank7.snip build/bank7.c D382-D397 FDF0-FEA4 EF19-EF45 D7B0-D7DE FFFA-FFFF $AM "VEC:$VEC" > /dev/null
+python3 gen_bank.py "$W/prg7_auto.s" "$INFO/prg7_auto.info" 7 build/bank7.snip build/bank7.c D382-D397 FDF0-FEA4 D7B0-D7DE FFFA-FFFF $AM "VEC:$VEC" > /dev/null
 if [ "$VARIANT" = "redux" ]; then
   echo "== trampoline patch (redux only) =="
   python3 patch_trampoline.py build/bank5.c build/bank6.c
