@@ -1,0 +1,4686 @@
+{
+ "enemies.asm": [
+  {
+   "file": "enemies.asm",
+   "cpu": "$8921",
+   "bank": 1,
+   "fileoff": "0x4931",
+   "sem": [
+    "Enemy data in West Hyrule and Death Mountain",
+    "Move Red Moblin on the long bridge after exiting Death Mountain to the right a bit so he spawn falling on scre",
+    "Enemy Attribute changes"
+   ],
+   "bytes": [
+    34
+   ],
+   "approx": false,
+   "trax": null
+  },
+  {
+   "file": "enemies.asm",
+   "cpu": "$94EB",
+   "bank": 1,
+   "fileoff": "0x54fb",
+   "sem": [],
+   "bytes": [
+    198,
+    197,
+    72,
+    72,
+    137,
+    197,
+    69,
+    197,
+    134,
+    133,
+    199,
+    198
+   ],
+   "approx": true,
+   "trax": null
+  },
+  {
+   "file": "enemies.asm",
+   "cpu": "$94F7",
+   "bank": 1,
+   "fileoff": "0x5507",
+   "sem": [
+    "Allow Dumb Moblin to give out minimum Exp",
+    "Enemy data in East Hyrule",
+    "Move Basilisk at cave north of Nabooru to the left, to prevent a weird screen wrap upon entry"
+   ],
+   "bytes": [
+    81,
+    80
+   ],
+   "approx": true,
+   "trax": null
+  },
+  {
+   "file": "enemies.asm",
+   "cpu": "$89CF",
+   "bank": 2,
+   "fileoff": "0x89df",
+   "sem": [
+    "Move Moa at Path of Fire entrance by the graveyard up, preventing a forced hit on Link."
+   ],
+   "bytes": [
+    125,
+    152
+   ],
+   "approx": false,
+   "trax": null
+  },
+  {
+   "file": "enemies.asm",
+   "cpu": "$8A1F",
+   "bank": 2,
+   "fileoff": "0x8a2f",
+   "sem": [],
+   "bytes": [
+    64
+   ],
+   "approx": false,
+   "trax": null
+  },
+  {
+   "file": "enemies.asm",
+   "cpu": "$94DB",
+   "bank": 2,
+   "fileoff": "0x94eb",
+   "sem": [],
+   "bytes": [
+    199,
+    215
+   ],
+   "approx": true,
+   "trax": null
+  },
+  {
+   "file": "enemies.asm",
+   "cpu": "$94E5",
+   "bank": 2,
+   "fileoff": "0x94f5",
+   "sem": [
+    "Fix a bug in the original game in which the Red and Orange variants of the Lizalfos had the Exp values changed"
+   ],
+   "bytes": [
+    131,
+    147
+   ],
+   "approx": true,
+   "trax": "bank2_Enemy_Attributes"
+  },
+  {
+   "file": "enemies.asm",
+   "cpu": "$94EF",
+   "bank": 2,
+   "fileoff": "0x94ff",
+   "sem": [
+    "Repointed the enemy data for the last scene in Old Kasuto.  Added an object for the sign, so now it has text."
+   ],
+   "bytes": [
+    138,
+    137,
+    73,
+    74
+   ],
+   "approx": true,
+   "trax": null
+  },
+  {
+   "file": "enemies.asm",
+   "cpu": "$85CB",
+   "bank": 3,
+   "fileoff": "0xc5db",
+   "sem": [
+    "UNUSED SPACE",
+    "Makes Towns Bots and Aches give out Exp (?)"
+   ],
+   "bytes": [
+    144,
+    115,
+    48,
+    204,
+    249,
+    112,
+    144,
+    201,
+    101,
+    110,
+    101,
+    109,
+    121,
+    95,
+    100,
+    97,
+    116,
+    97
+   ],
+   "approx": true,
+   "trax": true
+  },
+  {
+   "file": "enemies.asm",
+   "cpu": "$88D9",
+   "bank": 3,
+   "fileoff": "0xc8e9",
+   "sem": [
+    "UNUSED SPACE",
+    "Repointed the enemy data for the last scene in Old Kasuto.  Added an object for the sign, so now it has text."
+   ],
+   "bytes": [
+    123,
+    140
+   ],
+   "approx": false,
+   "trax": null
+  },
+  {
+   "file": "enemies.asm",
+   "cpu": "$8C30",
+   "bank": 3,
+   "fileoff": "0xcc40",
+   "sem": [
+    "76 21 is the new sign object, and all the original Moas are untouched."
+   ],
+   "bytes": [],
+   "approx": false,
+   "trax": null
+  },
+  {
+   "file": "enemies.asm",
+   "cpu": "$94D9",
+   "bank": 3,
+   "fileoff": "0xd4e9",
+   "sem": [
+    "Change enemy attribute",
+    "Move Red Iron Knuckle in Palace 4 that has a very high Y-position so it doesn't fall the entire height of the "
+   ],
+   "bytes": [
+    193
+   ],
+   "approx": true,
+   "trax": null
+  },
+  {
+   "file": "enemies.asm",
+   "cpu": "$8B64",
+   "bank": 4,
+   "fileoff": "0x10b74",
+   "sem": [
+    "Enemy HP changes for Palaces"
+   ],
+   "bytes": [
+    121
+   ],
+   "approx": true,
+   "trax": null
+  },
+  {
+   "file": "enemies.asm",
+   "cpu": "$9427",
+   "bank": 4,
+   "fileoff": "0x11437",
+   "sem": [],
+   "bytes": [
+    20,
+    250
+   ],
+   "approx": true,
+   "trax": null
+  },
+  {
+   "file": "enemies.asm",
+   "cpu": "$942E",
+   "bank": 4,
+   "fileoff": "0x1143e",
+   "sem": [
+    "Enemy attributes for Palaces A (Experience)"
+   ],
+   "bytes": [
+    10,
+    250,
+    20,
+    250
+   ],
+   "approx": true,
+   "trax": null
+  },
+  {
+   "file": "enemies.asm",
+   "cpu": "$94DB",
+   "bank": 4,
+   "fileoff": "0x114eb",
+   "sem": [
+    "Reduce experience points for Bubbles, add minimum experience for fodder enemies instead of being 0, and also d"
+   ],
+   "bytes": [
+    133,
+    71,
+    192,
+    192,
+    198,
+    0,
+    81,
+    128,
+    134,
+    0,
+    131
+   ],
+   "approx": false,
+   "trax": null
+  },
+  {
+   "file": "enemies.asm",
+   "cpu": "$94F1",
+   "bank": 4,
+   "fileoff": "0x11501",
+   "sem": [
+    "Make Bubble enemies non-respawnable to avoid Exp abuse given their reduced HP"
+   ],
+   "bytes": [
+    131,
+    75,
+    135,
+    134,
+    135,
+    202,
+    193
+   ],
+   "approx": false,
+   "trax": null
+  },
+  {
+   "file": "enemies.asm",
+   "cpu": "$9547",
+   "bank": 4,
+   "fileoff": "0x11557",
+   "sem": [],
+   "bytes": [
+    6,
+    70
+   ],
+   "approx": true,
+   "trax": null
+  },
+  {
+   "file": "enemies.asm",
+   "cpu": "$954F",
+   "bank": 4,
+   "fileoff": "0x1155f",
+   "sem": [
+    "Bubble Enemy HP for Palaces Type B"
+   ],
+   "bytes": [
+    6,
+    70
+   ],
+   "approx": true,
+   "trax": null
+  },
+  {
+   "file": "enemies.asm",
+   "cpu": "$A927",
+   "bank": 4,
+   "fileoff": "0x12937",
+   "sem": [],
+   "bytes": [
+    20,
+    250
+   ],
+   "approx": true,
+   "trax": null
+  },
+  {
+   "file": "enemies.asm",
+   "cpu": "$A92F",
+   "bank": 4,
+   "fileoff": "0x1293f",
+   "sem": [
+    "Enemy attribute changes for Palace Type B"
+   ],
+   "bytes": [
+    20,
+    250
+   ],
+   "approx": true,
+   "trax": null
+  },
+  {
+   "file": "enemies.asm",
+   "cpu": "$A9DB",
+   "bank": 4,
+   "fileoff": "0x129eb",
+   "sem": [
+    "Reduce experience points for Bubbles, add minimum experience for fodder enemies instead of being 0, and also d"
+   ],
+   "bytes": [
+    133,
+    87,
+    192,
+    192,
+    204,
+    0,
+    81,
+    128,
+    134,
+    198
+   ],
+   "approx": false,
+   "trax": null
+  },
+  {
+   "file": "enemies.asm",
+   "cpu": "$A9F1",
+   "bank": 4,
+   "fileoff": "0x12a01",
+   "sem": [
+    "Add enemies to two previously empty rooms in Great Palace",
+    "2 Firebird enemies to an elevator room, and Bagos to a bridge room"
+   ],
+   "bytes": [
+    131,
+    147
+   ],
+   "approx": true,
+   "trax": null
+  },
+  {
+   "file": "enemies.asm",
+   "cpu": "$85AD",
+   "bank": 5,
+   "fileoff": "0x145bd",
+   "sem": [
+    "Replace one of the two red potions before Thunderbird with a King Bot (in a similar position to one before thi"
+   ],
+   "bytes": [
+    95,
+    112,
+    0,
+    112,
+    14,
+    112,
+    0,
+    112
+   ],
+   "approx": true,
+   "trax": "bank5_Enemy_Pointers_Great_Palace"
+  },
+  {
+   "file": "enemies.asm",
+   "cpu": "$89BE",
+   "bank": 5,
+   "fileoff": "0x149ce",
+   "sem": [
+    "Enemy HP points for Great Palace"
+   ],
+   "bytes": [
+    23,
+    222
+   ],
+   "approx": false,
+   "trax": null
+  },
+  {
+   "file": "enemies.asm",
+   "cpu": "$9435",
+   "bank": 5,
+   "fileoff": "0x15445",
+   "sem": [
+    "Bubbles, King Bubble HP, and Fokkas HPs",
+    "Enemy attributes for Great Palace"
+   ],
+   "bytes": [
+    112,
+    112,
+    80,
+    224,
+    0,
+    40,
+    80
+   ],
+   "approx": false,
+   "trax": null
+  },
+  {
+   "file": "enemies.asm",
+   "cpu": "$94DB",
+   "bank": 5,
+   "fileoff": "0x154eb",
+   "sem": [
+    "Modify experience points for Bubbles, Bagos, Ropes, Skull Heads, Fokkas, Firebirds and King Bubble; add minimu",
+    "Disallow Moa & Bago from stealing Exp"
+   ],
+   "bytes": [
+    195,
+    194,
+    192,
+    208,
+    129,
+    0,
+    0,
+    130,
+    195,
+    5,
+    134,
+    134,
+    135,
+    64,
+    199,
+    200,
+    71,
+    192,
+    72,
+    139,
+    204
+   ],
+   "approx": false,
+   "trax": null
+  },
+  {
+   "file": "enemies.asm",
+   "cpu": "$E2FD",
+   "bank": 7,
+   "fileoff": "0x1e30d",
+   "sem": [],
+   "bytes": [],
+   "approx": true,
+   "trax": "bank7_Link_Hit_Routine"
+  }
+ ],
+ "manual_save.asm": [
+  {
+   "file": "manual_save.asm",
+   "cpu": "$A19F",
+   "bank": 0,
+   "fileoff": "0x21af",
+   "sem": [
+    "Change save input from controller 2 to controller 1 at Pause Pane"
+   ],
+   "bytes": [],
+   "approx": true,
+   "trax": "bank0_Manual_Save_Game_Routine_UP_AND_A"
+  },
+  {
+   "file": "manual_save.asm",
+   "cpu": "$A1DD",
+   "bank": 0,
+   "fileoff": "0x21ed",
+   "sem": [
+    "Life counter change for manual save"
+   ],
+   "bytes": [],
+   "approx": true,
+   "trax": "bank0_Pause_Pane_Pointer_5__Table_1DE4"
+  },
+  {
+   "file": "manual_save.asm",
+   "cpu": "$AB96",
+   "bank": 0,
+   "fileoff": "0x2ba6",
+   "sem": [
+    "Manual save fix so the game doesn't count saves as Deaths"
+   ],
+   "bytes": [],
+   "approx": true,
+   "trax": null
+  },
+  {
+   "file": "manual_save.asm",
+   "cpu": "$CA9C",
+   "bank": 7,
+   "fileoff": "0x1caac",
+   "sem": [
+    "Hijack for the manual save fix"
+   ],
+   "bytes": [],
+   "approx": true,
+   "trax": true
+  },
+  {
+   "file": "manual_save.asm",
+   "cpu": "$D39A",
+   "bank": 7,
+   "fileoff": "0x1d3aa",
+   "sem": [
+    "fill $04,$FF"
+   ],
+   "bytes": [],
+   "approx": true,
+   "trax": "bank7_UNUSED_D39A"
+  }
+ ],
+ "misc.asm": [
+  {
+   "file": "misc.asm",
+   "cpu": "$827F",
+   "bank": 0,
+   "fileoff": "0x28f",
+   "sem": [
+    "Change lava tiles to new animated ones"
+   ],
+   "bytes": [
+    161,
+    163
+   ],
+   "approx": false,
+   "trax": null
+  },
+  {
+   "file": "misc.asm",
+   "cpu": "$87CB",
+   "bank": 0,
+   "fileoff": "0x7db",
+   "sem": [
+    "Magic consumption table"
+   ],
+   "bytes": [
+    167,
+    168,
+    169,
+    170
+   ],
+   "approx": true,
+   "trax": true
+  },
+  {
+   "file": "misc.asm",
+   "cpu": "$8D7B",
+   "bank": 0,
+   "fileoff": "0xd8b",
+   "sem": [
+    "Magic consumption table",
+    "Fairy Cancel by Pressing A Button (by ShadowOne333)",
+    "Hijack original Fairy routine"
+   ],
+   "bytes": [
+    32,
+    24,
+    24,
+    16,
+    16,
+    16,
+    16,
+    16,
+    48,
+    40,
+    32,
+    32,
+    24,
+    16,
+    12,
+    8,
+    72,
+    72,
+    64,
+    64,
+    48,
+    48,
+    48,
+    48,
+    80,
+    80,
+    64,
+    64,
+    40,
+    40,
+    40,
+    40,
+    120,
+    80,
+    64,
+    32,
+    16,
+    16,
+    16,
+    16,
+    120,
+    120,
+    80,
+    48,
+    40,
+    32,
+    24,
+    16,
+    120,
+    112,
+    96,
+    80,
+    48,
+    32,
+    24,
+    16,
+    120,
+    120,
+    120,
+    120,
+    120,
+    120,
+    96,
+    64
+   ],
+   "approx": true,
+   "trax": "Table_for_Magic_Needed_for_Spells"
+  },
+  {
+   "file": "misc.asm",
+   "cpu": "$91AA",
+   "bank": 0,
+   "fileoff": "0x11ba",
+   "sem": [],
+   "bytes": [],
+   "approx": true,
+   "trax": "bank0_Fairy_Spell"
+  },
+  {
+   "file": "misc.asm",
+   "cpu": "$A920",
+   "bank": 0,
+   "fileoff": "0x2930",
+   "sem": [
+    "Original code"
+   ],
+   "bytes": [],
+   "approx": true,
+   "trax": null
+  },
+  {
+   "file": "misc.asm",
+   "cpu": "$9241",
+   "bank": 0,
+   "fileoff": "0x1251",
+   "sem": [
+    "Sword beam/fire speed"
+   ],
+   "bytes": [],
+   "approx": true,
+   "trax": "bank0_related_to_palette_cycling__flashing_"
+  },
+  {
+   "file": "misc.asm",
+   "cpu": "$9819",
+   "bank": 0,
+   "fileoff": "0x1829",
+   "sem": [
+    "30 - Speed when facing right, D0 - Speed when facing left",
+    "More common enemy drops",
+    "Reduce the number of enemies for getting an item from 6 to 5"
+   ],
+   "bytes": [
+    48,
+    208
+   ],
+   "approx": true,
+   "trax": null
+  },
+  {
+   "file": "misc.asm",
+   "cpu": "$E89F",
+   "bank": 7,
+   "fileoff": "0x1e8af",
+   "sem": [
+    "Save Experience gained to SRAM",
+    "%org($81C9,0)\t; 0x021D9",
+    "Originally STA $0775 and STA $0776"
+   ],
+   "bytes": [],
+   "approx": true,
+   "trax": "bank7_Drop_Item"
+  }
+ ],
+ "palaces.asm": [
+  {
+   "file": "palaces.asm",
+   "cpu": "$A012",
+   "bank": 4,
+   "fileoff": "0x12022",
+   "sem": [],
+   "bytes": [
+    65,
+    165,
+    99,
+    161
+   ],
+   "approx": true,
+   "trax": "bank4_Area_Pointers_Palaces_Type_B_"
+  },
+  {
+   "file": "palaces.asm",
+   "cpu": "$A042",
+   "bank": 4,
+   "fileoff": "0x12052",
+   "sem": [],
+   "bytes": [
+    65,
+    165,
+    99,
+    161
+   ],
+   "approx": true,
+   "trax": true
+  },
+  {
+   "file": "palaces.asm",
+   "cpu": "$A050",
+   "bank": 4,
+   "fileoff": "0x12060",
+   "sem": [],
+   "bytes": [
+    141,
+    167,
+    161,
+    161,
+    147,
+    163,
+    107,
+    167,
+    218,
+    166,
+    161,
+    161,
+    147,
+    163,
+    64,
+    166
+   ],
+   "approx": true,
+   "trax": true
+  },
+  {
+   "file": "palaces.asm",
+   "cpu": "$A06A",
+   "bank": 4,
+   "fileoff": "0x1207a",
+   "sem": [],
+   "bytes": [
+    101,
+    165,
+    38,
+    163
+   ],
+   "approx": true,
+   "trax": true
+  },
+  {
+   "file": "palaces.asm",
+   "cpu": "$A078",
+   "bank": 4,
+   "fileoff": "0x12088",
+   "sem": [
+    "UNUSED SPACE",
+    "New area data for certain rooms with windows in Palace 4"
+   ],
+   "bytes": [
+    65,
+    165,
+    48,
+    114
+   ],
+   "approx": true,
+   "trax": true
+  },
+  {
+   "file": "palaces.asm",
+   "cpu": "$A529",
+   "bank": 4,
+   "fileoff": "0x12539",
+   "sem": [],
+   "bytes": [
+    24,
+    96,
+    128,
+    19,
+    69,
+    0,
+    68,
+    0,
+    137,
+    5,
+    74,
+    0,
+    68,
+    0,
+    7,
+    241,
+    176,
+    113,
+    240,
+    80,
+    72,
+    0,
+    68,
+    0
+   ],
+   "approx": false,
+   "trax": "LA529"
+  },
+  {
+   "file": "palaces.asm",
+   "cpu": "$A75A",
+   "bank": 4,
+   "fileoff": "0x1276a",
+   "sem": [],
+   "bytes": [
+    17,
+    96,
+    128,
+    18,
+    191,
+    112,
+    68,
+    0,
+    73,
+    0,
+    180,
+    112,
+    141,
+    5,
+    153,
+    15,
+    5
+   ],
+   "approx": false,
+   "trax": "LA75A"
+  },
+  {
+   "file": "palaces.asm",
+   "cpu": "$8A86",
+   "bank": 5,
+   "fileoff": "0x14a96",
+   "sem": [
+    "PPU Macro for some Great Palace data (?)",
+    "Possibly fix spawn position of some enemies in Great Palace"
+   ],
+   "bytes": [
+    160,
+    62
+   ],
+   "approx": false,
+   "trax": "L8A7E"
+  },
+  {
+   "file": "palaces.asm",
+   "cpu": "$9058",
+   "bank": 5,
+   "fileoff": "0x15068",
+   "sem": [],
+   "bytes": [
+    33,
+    205,
+    5
+   ],
+   "approx": true,
+   "trax": "bank5_ppu_macro3"
+  },
+  {
+   "file": "palaces.asm",
+   "cpu": "$916E",
+   "bank": 5,
+   "fileoff": "0x1517e",
+   "sem": [],
+   "bytes": [
+    33,
+    205,
+    69,
+    244,
+    255
+   ],
+   "approx": true,
+   "trax": "bank5_ppu_macro4"
+  }
+ ],
+ "permanent_dolls.asm": [
+  {
+   "file": "permanent_dolls.asm",
+   "cpu": "$C358",
+   "bank": 7,
+   "fileoff": "0x1c368",
+   "sem": [
+    "Initialize unused RAM $0795 at $03 for the Permanent Link Dolls"
+   ],
+   "bytes": [],
+   "approx": true,
+   "trax": "bank7_Reset_Number_of_Lives__to_3_"
+  },
+  {
+   "file": "permanent_dolls.asm",
+   "cpu": "$D3B0",
+   "bank": 7,
+   "fileoff": "0x1d3c0",
+   "sem": [
+    "Jump to new Link Doll routine"
+   ],
+   "bytes": [],
+   "approx": true,
+   "trax": null
+  },
+  {
+   "file": "permanent_dolls.asm",
+   "cpu": "$E818",
+   "bank": 7,
+   "fileoff": "0x1e828",
+   "sem": [
+    "Check for amount of lives obtained"
+   ],
+   "bytes": [],
+   "approx": true,
+   "trax": "LE80C"
+  },
+  {
+   "file": "permanent_dolls.asm",
+   "cpu": "$FF57",
+   "bank": 7,
+   "fileoff": "0x1ff67",
+   "sem": [],
+   "bytes": [],
+   "approx": true,
+   "trax": null
+  }
+ ],
+ "restart_palace.asm": [
+  {
+   "file": "restart_palace.asm",
+   "cpu": "$AB10",
+   "bank": 0,
+   "fileoff": "0x2b20",
+   "sem": [],
+   "bytes": [],
+   "approx": true,
+   "trax": true
+  },
+  {
+   "file": "restart_palace.asm",
+   "cpu": "$AB30",
+   "bank": 0,
+   "fileoff": "0x2b40",
+   "sem": [
+    "Restart routines hi-jacks"
+   ],
+   "bytes": [
+    255,
+    255,
+    255,
+    0,
+    14,
+    255,
+    0,
+    255,
+    15,
+    255,
+    255,
+    35,
+    255,
+    36,
+    255,
+    0
+   ],
+   "approx": false,
+   "trax": true
+  },
+  {
+   "file": "restart_palace.asm",
+   "cpu": "$CAD0",
+   "bank": 7,
+   "fileoff": "0x1cae0",
+   "sem": [],
+   "bytes": [],
+   "approx": true,
+   "trax": "LCAC4"
+  }
+ ],
+ "saria_bridge.asm": [
+  {
+   "file": "saria_bridge.asm",
+   "cpu": "$97A4",
+   "bank": 0,
+   "fileoff": "0x17b4",
+   "sem": [],
+   "bytes": [],
+   "approx": true,
+   "trax": "L9794"
+  },
+  {
+   "file": "saria_bridge.asm",
+   "cpu": "$A826",
+   "bank": 0,
+   "fileoff": "0x2836",
+   "sem": [
+    "Related to the new HUD Hearts code"
+   ],
+   "bytes": [],
+   "approx": true,
+   "trax": true
+  },
+  {
+   "file": "saria_bridge.asm",
+   "cpu": "$AC90",
+   "bank": 0,
+   "fileoff": "0x2ca0",
+   "sem": [],
+   "bytes": [],
+   "approx": true,
+   "trax": true
+  },
+  {
+   "file": "saria_bridge.asm",
+   "cpu": "$ACD0",
+   "bank": 0,
+   "fileoff": "0x2ce0",
+   "sem": [
+    "fill $03,$FF"
+   ],
+   "bytes": [],
+   "approx": true,
+   "trax": true
+  },
+  {
+   "file": "saria_bridge.asm",
+   "cpu": "$AD00",
+   "bank": 0,
+   "fileoff": "0x2d10",
+   "sem": [
+    "Modify level data for the Saria Bridge area"
+   ],
+   "bytes": [],
+   "approx": true,
+   "trax": true
+  },
+  {
+   "file": "saria_bridge.asm",
+   "cpu": "$8A7C",
+   "bank": 3,
+   "fileoff": "0xca8c",
+   "sem": [
+    "Related to Saria Bridge hack"
+   ],
+   "bytes": [
+    244,
+    103,
+    255,
+    21,
+    109
+   ],
+   "approx": false,
+   "trax": null
+  },
+  {
+   "file": "saria_bridge.asm",
+   "cpu": "$C1F6",
+   "bank": 7,
+   "fileoff": "0x1c206",
+   "sem": [],
+   "bytes": [],
+   "approx": true,
+   "trax": "LC1DD"
+  }
+ ],
+ "sword_reach.asm": [
+  {
+   "file": "sword_reach.asm",
+   "cpu": "$E99C",
+   "bank": 7,
+   "fileoff": "0x1e9ac",
+   "sem": [],
+   "bytes": [
+    250,
+    0,
+    156,
+    233
+   ],
+   "approx": true,
+   "trax": "bank7_table26"
+  }
+ ],
+ "tunic.asm": [
+  {
+   "file": "tunic.asm",
+   "cpu": "$8DD4",
+   "bank": 0,
+   "fileoff": "0xde4",
+   "sem": [],
+   "bytes": [],
+   "approx": true,
+   "trax": "Spell_Casting_Routine"
+  },
+  {
+   "file": "tunic.asm",
+   "cpu": "$8E48",
+   "bank": 0,
+   "fileoff": "0xe58",
+   "sem": [
+    "Main Tunic changing routine"
+   ],
+   "bytes": [
+    192,
+    170,
+    141,
+    142
+   ],
+   "approx": true,
+   "trax": "Pointer_Table_for_spells_routines"
+  },
+  {
+   "file": "tunic.asm",
+   "cpu": "$AAC0",
+   "bank": 0,
+   "fileoff": "0x2ad0",
+   "sem": [],
+   "bytes": [],
+   "approx": true,
+   "trax": true
+  }
+ ],
+ "overworld_animation.asm": [
+  {
+   "file": "overworld_animation.asm",
+   "cpu": "$AA40",
+   "bank": 0,
+   "fileoff": "0x2a50",
+   "sem": [],
+   "bytes": [],
+   "approx": true,
+   "trax": "bank0_unused_space_big"
+  },
+  {
+   "file": "overworld_animation.asm",
+   "cpu": "$AA70",
+   "bank": 0,
+   "fileoff": "0x2a80",
+   "sem": [],
+   "bytes": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "approx": false,
+   "trax": "bank0_unused_space_big"
+  },
+  {
+   "file": "overworld_animation.asm",
+   "cpu": "$AA80",
+   "bank": 0,
+   "fileoff": "0x2a90",
+   "sem": [],
+   "bytes": [
+    8,
+    1,
+    0,
+    1
+   ],
+   "approx": false,
+   "trax": "bank0_unused_space_big"
+  },
+  {
+   "file": "overworld_animation.asm",
+   "cpu": "$AA90",
+   "bank": 0,
+   "fileoff": "0x2aa0",
+   "sem": [],
+   "bytes": [
+    4,
+    0,
+    1,
+    1
+   ],
+   "approx": false,
+   "trax": "bank0_unused_space_big"
+  },
+  {
+   "file": "overworld_animation.asm",
+   "cpu": "$AAA0",
+   "bank": 0,
+   "fileoff": "0x2ab0",
+   "sem": [],
+   "bytes": [
+    2,
+    1,
+    1,
+    1
+   ],
+   "approx": false,
+   "trax": true
+  },
+  {
+   "file": "overworld_animation.asm",
+   "cpu": "$AAB0",
+   "bank": 0,
+   "fileoff": "0x2ac0",
+   "sem": [
+    "Jump to custom subroutine for Animated tiles on Overworld"
+   ],
+   "bytes": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "approx": false,
+   "trax": true
+  },
+  {
+   "file": "overworld_animation.asm",
+   "cpu": "$C182",
+   "bank": 7,
+   "fileoff": "0x1c192",
+   "sem": [
+    "NMI hijack for animation code"
+   ],
+   "bytes": [],
+   "approx": true,
+   "trax": true
+  },
+  {
+   "file": "overworld_animation.asm",
+   "cpu": "$FF4C",
+   "bank": 7,
+   "fileoff": "0x1ff5c",
+   "sem": [],
+   "bytes": [],
+   "approx": true,
+   "trax": "bank7_UNUSED_FF4C"
+  }
+ ],
+ "overworld_pause.asm": [
+  {
+   "file": "overworld_pause.asm",
+   "cpu": "$A1B3",
+   "bank": 0,
+   "fileoff": "0x21c3",
+   "sem": [],
+   "bytes": [],
+   "approx": true,
+   "trax": "LA1A5"
+  },
+  {
+   "file": "overworld_pause.asm",
+   "cpu": "$A25D",
+   "bank": 0,
+   "fileoff": "0x226d",
+   "sem": [
+    "fill $06,$EA",
+    "UNUSED / FREE SPACE",
+    "Reset ($FE) the dim effect when you open the save menu on the world map."
+   ],
+   "bytes": [],
+   "approx": true,
+   "trax": "LA256"
+  },
+  {
+   "file": "overworld_pause.asm",
+   "cpu": "$A8A0",
+   "bank": 0,
+   "fileoff": "0x28b0",
+   "sem": [],
+   "bytes": [],
+   "approx": true,
+   "trax": null
+  },
+  {
+   "file": "overworld_pause.asm",
+   "cpu": "$ABA0",
+   "bank": 0,
+   "fileoff": "0x2bb0",
+   "sem": [],
+   "bytes": [],
+   "approx": true,
+   "trax": true
+  },
+  {
+   "file": "overworld_pause.asm",
+   "cpu": "$ABB0",
+   "bank": 0,
+   "fileoff": "0x2bc0",
+   "sem": [],
+   "bytes": [],
+   "approx": true,
+   "trax": true
+  }
+ ],
+ "battle_theme.asm": [
+  {
+   "file": "battle_theme.asm",
+   "cpu": "$8891",
+   "bank": 0,
+   "fileoff": "0x8a1",
+   "sem": [
+    "Overworld music change routine by IcePenguin"
+   ],
+   "bytes": [],
+   "approx": true,
+   "trax": true
+  },
+  {
+   "file": "battle_theme.asm",
+   "cpu": "$A8F0",
+   "bank": 0,
+   "fileoff": "0x2900",
+   "sem": [
+    "Music data modifications"
+   ],
+   "bytes": [],
+   "approx": true,
+   "trax": null
+  },
+  {
+   "file": "battle_theme.asm",
+   "cpu": "$9489",
+   "bank": 6,
+   "fileoff": "0x19499",
+   "sem": [],
+   "bytes": [],
+   "approx": true,
+   "trax": true
+  },
+  {
+   "file": "battle_theme.asm",
+   "cpu": "$9DC0",
+   "bank": 6,
+   "fileoff": "0x19dd0",
+   "sem": [],
+   "bytes": [],
+   "approx": true,
+   "trax": "Bank6__UNUSED_1"
+  },
+  {
+   "file": "battle_theme.asm",
+   "cpu": "$A000",
+   "bank": 6,
+   "fileoff": "0x1a010",
+   "sem": [
+    "Table for ?, Related to Music",
+    "Intro - Part 1 (08 - 1F)",
+    "Intro - Part 2 (0A - 25)"
+   ],
+   "bytes": [
+    8,
+    10,
+    23,
+    30,
+    28,
+    46,
+    46,
+    46,
+    47,
+    0,
+    53,
+    53,
+    59,
+    65,
+    59,
+    71,
+    77,
+    77,
+    83,
+    89,
+    83,
+    95,
+    0,
+    101,
+    107,
+    113,
+    119,
+    0,
+    125,
+    0,
+    136,
+    136,
+    142,
+    142,
+    136,
+    136,
+    142,
+    142,
+    148,
+    148,
+    154,
+    154,
+    148,
+    148,
+    154,
+    154,
+    0,
+    24,
+    115,
+    176,
+    75,
+    39,
+    104,
+    24,
+    235,
+    176,
+    60,
+    29,
+    86,
+    24,
+    72,
+    177,
+    22,
+    10,
+    36,
+    24,
+    115,
+    177,
+    29,
+    13,
+    40,
+    24,
+    162,
+    177,
+    37,
+    19,
+    49,
+    24,
+    218,
+    177,
+    15,
+    8,
+    27,
+    24,
+    252,
+    177,
+    25,
+    13,
+    29,
+    24,
+    29,
+    178,
+    29,
+    13,
+    33,
+    24,
+    66,
+    178,
+    13,
+    9,
+    21,
+    8,
+    95,
+    178,
+    23,
+    12,
+    47,
+    8,
+    149,
+    178,
+    26,
+    13,
+    50,
+    8,
+    206,
+    178,
+    49,
+    25,
+    81,
+    8,
+    38,
+    179,
+    63,
+    32,
+    96,
+    24,
+    177,
+    179,
+    17,
+    9,
+    0,
+    66,
+    162,
+    13,
+    9,
+    21,
+    16,
+    95,
+    162,
+    7,
+    4,
+    0,
+    16,
+    108,
+    162,
+    7,
+    4,
+    0,
+    16,
+    121,
+    162,
+    13,
+    7,
+    0,
+    16,
+    139,
+    162,
+    13,
+    7,
+    0,
+    16
+   ],
+   "approx": true,
+   "trax": "Index_Table_1"
+  },
+  {
+   "file": "battle_theme.asm",
+   "cpu": "$A0A1",
+   "bank": 6,
+   "fileoff": "0x1a0b1",
+   "sem": [],
+   "bytes": [],
+   "approx": false,
+   "trax": null
+  },
+  {
+   "file": "battle_theme.asm",
+   "cpu": "$A25F",
+   "bank": 6,
+   "fileoff": "0x1a26f",
+   "sem": [],
+   "bytes": [
+    27,
+    25,
+    214,
+    0,
+    17,
+    15,
+    204,
+    218,
+    154,
+    218,
+    154,
+    154,
+    154,
+    33,
+    31,
+    220,
+    0,
+    23,
+    21,
+    210,
+    224,
+    160,
+    224,
+    160,
+    160,
+    160,
+    154,
+    160,
+    166,
+    236,
+    166,
+    224,
+    0,
+    148,
+    154,
+    160,
+    230,
+    160,
+    218,
+    154,
+    218,
+    224,
+    154,
+    230,
+    152,
+    158,
+    164,
+    234,
+    164,
+    222,
+    0,
+    146,
+    152,
+    158,
+    228,
+    158,
+    216,
+    152,
+    216,
+    222,
+    152,
+    228,
+    172,
+    164,
+    154,
+    174,
+    164,
+    158,
+    51,
+    67,
+    0
+   ],
+   "approx": false,
+   "trax": "Song_Data_1__Square1__09"
+  },
+  {
+   "file": "battle_theme.asm",
+   "cpu": "$A2A6",
+   "bank": 6,
+   "fileoff": "0x1a2b6",
+   "sem": [],
+   "bytes": [],
+   "approx": false,
+   "trax": null
+  },
+  {
+   "file": "battle_theme.asm",
+   "cpu": "$B072",
+   "bank": 6,
+   "fileoff": "0x1b082",
+   "sem": [],
+   "bytes": [
+    0
+   ],
+   "approx": false,
+   "trax": null
+  },
+  {
+   "file": "battle_theme.asm",
+   "cpu": "$B0EB",
+   "bank": 6,
+   "fileoff": "0x1b0fb",
+   "sem": [],
+   "bytes": [
+    99,
+    66,
+    34,
+    163,
+    165,
+    169,
+    110,
+    26,
+    108,
+    26,
+    104,
+    26,
+    100,
+    26,
+    98,
+    30,
+    99,
+    179,
+    179,
+    179,
+    232,
+    179,
+    179,
+    179,
+    232,
+    179,
+    179,
+    179,
+    0,
+    208,
+    149,
+    145,
+    143,
+    80,
+    16,
+    145,
+    149,
+    163,
+    90,
+    20,
+    90,
+    20,
+    90,
+    20,
+    90,
+    20,
+    80,
+    16,
+    81,
+    169,
+    169,
+    169,
+    226,
+    169,
+    169,
+    169,
+    226,
+    169,
+    169,
+    169,
+    218,
+    155,
+    155,
+    155,
+    226,
+    218,
+    228,
+    228,
+    228,
+    228,
+    218,
+    155,
+    155,
+    155,
+    218,
+    185,
+    185,
+    185,
+    242,
+    185,
+    185,
+    185,
+    242,
+    185,
+    185,
+    185,
+    200,
+    137,
+    137,
+    137,
+    200,
+    200,
+    0
+   ],
+   "approx": false,
+   "trax": null
+  },
+  {
+   "file": "battle_theme.asm",
+   "cpu": "$C436",
+   "bank": 7,
+   "fileoff": "0x1c446",
+   "sem": [
+    "Related to the Battle Theme music"
+   ],
+   "bytes": [],
+   "approx": true,
+   "trax": "LC436"
+  },
+  {
+   "file": "battle_theme.asm",
+   "cpu": "$CBAA",
+   "bank": 7,
+   "fileoff": "0x1cbba",
+   "sem": [],
+   "bytes": [],
+   "approx": true,
+   "trax": "LCBA5"
+  },
+  {
+   "file": "battle_theme.asm",
+   "cpu": "$CBC8",
+   "bank": 7,
+   "fileoff": "0x1cbd8",
+   "sem": [
+    "Routine for loading new battle theme into East Hyrule"
+   ],
+   "bytes": [],
+   "approx": true,
+   "trax": "LCBB8"
+  },
+  {
+   "file": "battle_theme.asm",
+   "cpu": "$FEAA",
+   "bank": 7,
+   "fileoff": "0x1feba",
+   "sem": [],
+   "bytes": [],
+   "approx": true,
+   "trax": "bank7_UNUSED_FEAA"
+  }
+ ],
+ "lagpatch.asm": [
+  {
+   "file": "lagpatch.asm",
+   "cpu": "$E001",
+   "bank": 7,
+   "fileoff": "0x1e011",
+   "sem": [],
+   "bytes": [],
+   "approx": true,
+   "trax": "LE001"
+  },
+  {
+   "file": "lagpatch.asm",
+   "cpu": "$E015",
+   "bank": 7,
+   "fileoff": "0x1e025",
+   "sem": [
+    "This patch optimizes the F27D function which creates a bit mask of which sprites of a metasprite are offscreen",
+    "for (Y = 3; Y >= 0; Y--)",
+    "*(word *)$e = 3b[X]:4d[X] + f274[Y] ; 0, 8, $10, $18"
+   ],
+   "bytes": [],
+   "approx": true,
+   "trax": true
+  },
+  {
+   "file": "lagpatch.asm",
+   "cpu": "$F27F",
+   "bank": 7,
+   "fileoff": "0x1f28f",
+   "sem": [
+    "$0A bytes",
+    "Calculate delta = x + $18 - screen_x"
+   ],
+   "bytes": [],
+   "approx": true,
+   "trax": "bank7_code51"
+  },
+  {
+   "file": "lagpatch.asm",
+   "cpu": "$A6AE",
+   "bank": 5,
+   "fileoff": "0x166be",
+   "sem": [
+    "Hijack Load Save init at boot routine to place our code in SRAM"
+   ],
+   "bytes": [],
+   "approx": true,
+   "trax": "bank5_PowerON__Reset_Memory"
+  },
+  {
+   "file": "lagpatch.asm",
+   "cpu": "$A590",
+   "bank": 5,
+   "fileoff": "0x165a0",
+   "sem": [
+    "Start loop to copy our code to RAM"
+   ],
+   "bytes": [],
+   "approx": true,
+   "trax": null
+  }
+ ],
+ "script.asm": [
+  {
+   "file": "script.asm",
+   "cpu": "$AFBE",
+   "bank": 3,
+   "fileoff": "0xefce",
+   "sem": [
+    "West Hyrule Towns Text pointers"
+   ],
+   "bytes": [],
+   "approx": true,
+   "trax": "bank3_Dialogs_Pointer_Table_Towns_in_West_Hyrule"
+  },
+  {
+   "file": "script.asm",
+   "cpu": "$B026",
+   "bank": 3,
+   "fileoff": "0xf036",
+   "sem": [
+    "East Hyrule Towns Text pointers",
+    "Dialogue",
+    "Starting address for Text"
+   ],
+   "bytes": [],
+   "approx": true,
+   "trax": "bank3_Dialogs_Pointer_Table_Towns_in_East_Hyrule"
+  },
+  {
+   "file": "script.asm",
+   "cpu": "$A380",
+   "bank": 3,
+   "fileoff": "0xe390",
+   "sem": [
+    "WEST HYRULE TOWNS TEXT"
+   ],
+   "bytes": [],
+   "approx": false,
+   "trax": "bank3_Dialogs_Text_Table"
+  },
+  {
+   "file": "script.asm",
+   "cpu": "$B810",
+   "bank": 3,
+   "fileoff": "0xf820",
+   "sem": [],
+   "bytes": [
+    218,
+    244,
+    230,
+    222,
+    236,
+    236,
+    218,
+    224,
+    222,
+    207,
+    253,
+    226,
+    237,
+    244,
+    235,
+    222,
+    218,
+    221,
+    236,
+    207,
+    207,
+    207,
+    254,
+    237,
+    225,
+    222,
+    244,
+    230,
+    218,
+    224,
+    226,
+    220,
+    253,
+    228,
+    222,
+    242,
+    207,
+    207,
+    207,
+    253,
+    237,
+    235,
+    222,
+    218,
+    236,
+    238,
+    235,
+    222,
+    253,
+    232,
+    223,
+    244,
+    228,
+    218,
+    236,
+    238,
+    237,
+    232,
+    207,
+    255
+   ],
+   "approx": false,
+   "trax": null
+  }
+ ],
+ "story.asm": [
+  {
+   "file": "story.asm",
+   "cpu": "$AC75",
+   "bank": 5,
+   "fileoff": "0x16c85",
+   "sem": [],
+   "bytes": [],
+   "approx": true,
+   "trax": true
+  },
+  {
+   "file": "story.asm",
+   "cpu": "$AC7A",
+   "bank": 5,
+   "fileoff": "0x16c8a",
+   "sem": [
+    "Intro story text pointers"
+   ],
+   "bytes": [],
+   "approx": true,
+   "trax": true
+  },
+  {
+   "file": "story.asm",
+   "cpu": "$AAE5",
+   "bank": 5,
+   "fileoff": "0x16af5",
+   "sem": [
+    "Low byte section of the pointers"
+   ],
+   "bytes": [],
+   "approx": false,
+   "trax": "LAAE5"
+  },
+  {
+   "file": "story.asm",
+   "cpu": "$A932",
+   "bank": 5,
+   "fileoff": "0x16942",
+   "sem": [],
+   "bytes": [
+    218,
+    223,
+    237,
+    222,
+    235,
+    244,
+    224,
+    218,
+    231,
+    232,
+    231,
+    244,
+    240,
+    218,
+    236,
+    244,
+    221,
+    222,
+    236,
+    237,
+    235,
+    232,
+    242,
+    222,
+    221,
+    156,
+    244,
+    244,
+    253
+   ],
+   "approx": false,
+   "trax": "bank5_table_intro_screen_text"
+  }
+ ],
+ "credits.asm": [
+  {
+   "file": "credits.asm",
+   "cpu": "$9259",
+   "bank": 5,
+   "fileoff": "0x15269",
+   "sem": [
+    "Pointer table for End Credits",
+    "Credits text",
+    "Starting address for Text"
+   ],
+   "bytes": [],
+   "approx": true,
+   "trax": "bank5_Pointer_table_for_End_Credits"
+  },
+  {
+   "file": "credits.asm",
+   "cpu": "$927D",
+   "bank": 5,
+   "fileoff": "0x1528d",
+   "sem": [
+    "org $1527D"
+   ],
+   "bytes": [],
+   "approx": false,
+   "trax": "bank5_End_Credits"
+  },
+  {
+   "file": "credits.asm",
+   "cpu": "$A550",
+   "bank": 5,
+   "fileoff": "0x16560",
+   "sem": [
+    "org $16560"
+   ],
+   "bytes": [],
+   "approx": false,
+   "trax": null
+  }
+ ],
+ "game_over.asm": [
+  {
+   "file": "game_over.asm",
+   "cpu": "$FE11",
+   "bank": 7,
+   "fileoff": "0x1fe21",
+   "sem": [],
+   "bytes": [
+    34,
+    5,
+    22,
+    237,
+    232,
+    244,
+    218,
+    239,
+    232,
+    226,
+    221,
+    244,
+    221,
+    218,
+    230,
+    218,
+    224,
+    226,
+    231,
+    224,
+    244,
+    236,
+    218,
+    239,
+    222,
+    237,
+    232,
+    244,
+    218,
+    239,
+    232,
+    226,
+    221,
+    244,
+    221,
+    218,
+    230,
+    218,
+    224,
+    226,
+    231,
+    224,
+    244,
+    224,
+    218,
+    230,
+    222,
+    34,
+    69,
+    22,
+    221,
+    218,
+    237,
+    218,
+    50,
+    244,
+    244,
+    225,
+    232,
+    229,
+    221,
+    244,
+    244,
+    221,
+    232,
+    240,
+    231,
+    244,
+    244,
+    237,
+    225,
+    222,
+    226,
+    231,
+    223,
+    232,
+    244,
+    244,
+    236,
+    218,
+    239,
+    222,
+    221,
+    50,
+    244,
+    244,
+    225,
+    232,
+    229,
+    221,
+    244,
+    244,
+    226,
+    231,
+    34,
+    133,
+    22,
+    235,
+    222,
+    236,
+    222,
+    237,
+    244,
+    244,
+    219,
+    238,
+    237,
+    237,
+    232,
+    231,
+    244,
+    244,
+    218,
+    236,
+    244,
+    244,
+    242,
+    232,
+    238,
+    235,
+    222,
+    236,
+    222,
+    237,
+    244,
+    244,
+    219,
+    238,
+    237,
+    237,
+    232,
+    231,
+    244,
+    244,
+    218,
+    236,
+    244,
+    244,
+    242,
+    232,
+    238,
+    34,
+    197,
+    22,
+    237,
+    238,
+    235,
+    231,
+    244,
+    244,
+    237,
+    225,
+    222,
+    244,
+    244,
+    233,
+    232,
+    240,
+    222,
+    235,
+    244,
+    244,
+    232,
+    223,
+    223,
+    207,
+    237,
+    238,
+    235,
+    231,
+    244,
+    233,
+    232,
+    240,
+    222,
+    235,
+    244,
+    232,
+    223,
+    223,
+    207,
+    244,
+    244,
+    244,
+    244,
+    244,
+    244,
+    244,
+    255
+   ],
+   "approx": false,
+   "v3_rom_bytes": [],
+   "v3_text": "",
+   "version_skew": true,
+   "skew_note": "current source rewrites SAVE text; v3 ROM (lift target) has vanilla GAME text",
+   "trax": true
+  }
+ ],
+ "textmisc.asm": [
+  {
+   "file": "textmisc.asm",
+   "cpu": "$B614",
+   "bank": 3,
+   "fileoff": "0xf624",
+   "sem": [
+    "Text delay after $FD and $FE commands (newline and delay, respectively)"
+   ],
+   "bytes": [],
+   "approx": true,
+   "trax": true
+  },
+  {
+   "file": "textmisc.asm",
+   "cpu": "$B656",
+   "bank": 3,
+   "fileoff": "0xf666",
+   "sem": [
+    "Add 0x20 to the Name Table address offset (RAM $048A for Y offset) instead of 0x40 when a line break happens, "
+   ],
+   "bytes": [],
+   "approx": true,
+   "trax": "bank3_End_of_Line_Routine"
+  },
+  {
+   "file": "textmisc.asm",
+   "cpu": "$B66A",
+   "bank": 3,
+   "fileoff": "0xf67a",
+   "sem": [],
+   "bytes": [],
+   "approx": true,
+   "trax": "LB65E"
+  },
+  {
+   "file": "textmisc.asm",
+   "cpu": "$B6F4",
+   "bank": 3,
+   "fileoff": "0xf704",
+   "sem": [],
+   "bytes": [],
+   "approx": true,
+   "trax": "LB6F2"
+  },
+  {
+   "file": "textmisc.asm",
+   "cpu": "$B739",
+   "bank": 3,
+   "fileoff": "0xf749",
+   "sem": [],
+   "bytes": [],
+   "approx": true,
+   "trax": true
+  },
+  {
+   "file": "textmisc.asm",
+   "cpu": "$B74D",
+   "bank": 3,
+   "fileoff": "0xf75d",
+   "sem": [
+    "Reduce delay between letters"
+   ],
+   "bytes": [],
+   "approx": true,
+   "trax": true
+  }
+ ],
+ "graphics.asm": [
+  {
+   "file": "graphics.asm",
+   "cpu": "$8000",
+   "bank": 8,
+   "fileoff": "CHR",
+   "sem": [
+    "Restore bankcross checks"
+   ],
+   "bytes": [],
+   "approx": true
+  }
+ ],
+ "hud_hearts.asm": [
+  {
+   "file": "hud_hearts.asm",
+   "cpu": "$979C",
+   "bank": 0,
+   "fileoff": "0x17ac",
+   "sem": [
+    "Hearts in Life meter"
+   ],
+   "bytes": [],
+   "approx": true,
+   "trax": "L9794"
+  },
+  {
+   "file": "hud_hearts.asm",
+   "cpu": "$B000",
+   "bank": 0,
+   "fileoff": "0x3010",
+   "sem": [],
+   "bytes": [],
+   "approx": true,
+   "trax": true
+  },
+  {
+   "file": "hud_hearts.asm",
+   "cpu": "$B100",
+   "bank": 0,
+   "fileoff": "0x3110",
+   "sem": [
+    "Load current life left in Meter for HUD update"
+   ],
+   "bytes": [],
+   "approx": true,
+   "trax": null
+  },
+  {
+   "file": "hud_hearts.asm",
+   "cpu": "$D4D1",
+   "bank": 7,
+   "fileoff": "0x1d4e1",
+   "sem": [],
+   "bytes": [],
+   "approx": true,
+   "trax": "LD4CE"
+  }
+ ],
+ "hud_tiles.asm": [
+  {
+   "file": "hud_tiles.asm",
+   "cpu": "$962E",
+   "bank": 0,
+   "fileoff": "0x163e",
+   "sem": [
+    "Magic level number PPU transfer",
+    "Magic spacing PPU transfer",
+    "Life level number PPU transfer"
+   ],
+   "bytes": [
+    32,
+    70,
+    1,
+    209,
+    32,
+    73,
+    11,
+    209,
+    244,
+    249,
+    244,
+    244,
+    244,
+    244,
+    244,
+    244,
+    244,
+    244,
+    255,
+    32,
+    67,
+    1,
+    209,
+    32,
+    108,
+    16,
+    244,
+    244,
+    244,
+    244,
+    244,
+    244,
+    244,
+    244,
+    244,
+    244,
+    244,
+    244,
+    206,
+    206,
+    244,
+    244,
+    255
+   ],
+   "approx": false,
+   "trax": true
+  },
+  {
+   "file": "hud_tiles.asm",
+   "cpu": "$968B",
+   "bank": 0,
+   "fileoff": "0x169b",
+   "sem": [
+    "STUFF RELATED TO HUD"
+   ],
+   "bytes": [
+    8,
+    8
+   ],
+   "approx": true,
+   "trax": "L968B"
+  },
+  {
+   "file": "hud_tiles.asm",
+   "cpu": "$96BD",
+   "bank": 0,
+   "fileoff": "0x16cd",
+   "sem": [],
+   "bytes": [],
+   "approx": true,
+   "trax": "L96B7"
+  },
+  {
+   "file": "hud_tiles.asm",
+   "cpu": "$96C5",
+   "bank": 0,
+   "fileoff": "0x16d5",
+   "sem": [
+    "Change level digit used for Attack for Life"
+   ],
+   "bytes": [],
+   "approx": true,
+   "trax": "L96B7"
+  },
+  {
+   "file": "hud_tiles.asm",
+   "cpu": "$96CE",
+   "bank": 0,
+   "fileoff": "0x16de",
+   "sem": [],
+   "bytes": [],
+   "approx": true,
+   "trax": "L96B7"
+  },
+  {
+   "file": "hud_tiles.asm",
+   "cpu": "$96EC",
+   "bank": 0,
+   "fileoff": "0x16fc",
+   "sem": [],
+   "bytes": [],
+   "approx": true,
+   "trax": "L96EC"
+  },
+  {
+   "file": "hud_tiles.asm",
+   "cpu": "$9707",
+   "bank": 0,
+   "fileoff": "0x1717",
+   "sem": [],
+   "bytes": [],
+   "approx": true,
+   "trax": "L9701"
+  },
+  {
+   "file": "hud_tiles.asm",
+   "cpu": "$972E",
+   "bank": 0,
+   "fileoff": "0x173e",
+   "sem": [],
+   "bytes": [],
+   "approx": true,
+   "trax": "L972E"
+  },
+  {
+   "file": "hud_tiles.asm",
+   "cpu": "$9736",
+   "bank": 0,
+   "fileoff": "0x1746",
+   "sem": [
+    "Change level digit used for Life for Attack"
+   ],
+   "bytes": [],
+   "approx": true,
+   "trax": "L972E"
+  },
+  {
+   "file": "hud_tiles.asm",
+   "cpu": "$973F",
+   "bank": 0,
+   "fileoff": "0x174f",
+   "sem": [],
+   "bytes": [],
+   "approx": true,
+   "trax": "L972E"
+  },
+  {
+   "file": "hud_tiles.asm",
+   "cpu": "$9758",
+   "bank": 0,
+   "fileoff": "0x1768",
+   "sem": [],
+   "bytes": [],
+   "approx": true,
+   "trax": true
+  },
+  {
+   "file": "hud_tiles.asm",
+   "cpu": "$9778",
+   "bank": 0,
+   "fileoff": "0x1788",
+   "sem": [
+    "Pointer for HUD PPU transfers table"
+   ],
+   "bytes": [],
+   "approx": true,
+   "trax": true
+  },
+  {
+   "file": "hud_tiles.asm",
+   "cpu": "$97CF",
+   "bank": 0,
+   "fileoff": "0x17df",
+   "sem": [
+    "Repointed Experience points PPU transfers"
+   ],
+   "bytes": [],
+   "approx": true,
+   "trax": "L97C7"
+  },
+  {
+   "file": "hud_tiles.asm",
+   "cpu": "$AB50",
+   "bank": 0,
+   "fileoff": "0x2b60",
+   "sem": [],
+   "bytes": [
+    32,
+    88,
+    1,
+    209,
+    32,
+    66,
+    18,
+    244,
+    244,
+    244,
+    244,
+    244,
+    244,
+    244,
+    244,
+    244,
+    244,
+    208,
+    208,
+    208,
+    208,
+    206,
+    208,
+    208,
+    208
+   ],
+   "approx": false,
+   "trax": true
+  },
+  {
+   "file": "hud_tiles.asm",
+   "cpu": "$AB70",
+   "bank": 0,
+   "fileoff": "0x2b80",
+   "sem": [],
+   "bytes": [
+    15,
+    15
+   ],
+   "approx": false,
+   "trax": true
+  },
+  {
+   "file": "hud_tiles.asm",
+   "cpu": "$AB80",
+   "bank": 0,
+   "fileoff": "0x2b90",
+   "sem": [
+    "HUD Tile mapping PPU transfers"
+   ],
+   "bytes": [
+    32,
+    91,
+    1,
+    209,
+    32,
+    94,
+    12,
+    209,
+    244,
+    244,
+    249,
+    244,
+    244,
+    244,
+    244,
+    244,
+    244,
+    244,
+    244,
+    255
+   ],
+   "approx": false,
+   "trax": true
+  },
+  {
+   "file": "hud_tiles.asm",
+   "cpu": "$D0D1",
+   "bank": 7,
+   "fileoff": "0x1d0e1",
+   "sem": [],
+   "bytes": [
+    32,
+    120,
+    6,
+    120,
+    32,
+    251,
+    229,
+    222,
+    239,
+    222,
+    229
+   ],
+   "approx": true,
+   "trax": "bank7_Tables_for_some_PPU_Command_Data"
+  }
+ ],
+ "palettes.asm": [
+  {
+   "file": "palettes.asm",
+   "cpu": "$A849",
+   "bank": 0,
+   "fileoff": "0x2859",
+   "sem": [
+    "Magic Flash palette modifications for Anti-seizure measures"
+   ],
+   "bytes": [
+    15,
+    7,
+    55,
+    42
+   ],
+   "approx": true,
+   "trax": null
+  },
+  {
+   "file": "palettes.asm",
+   "cpu": "$A9F0",
+   "bank": 0,
+   "fileoff": "0x2a00",
+   "sem": [
+    "%org($A9F9,0)\t; 0x02A09",
+    "Change palettes at West Hyrule so it doesn't blend with Link's new palette"
+   ],
+   "bytes": [
+    2,
+    3,
+    2,
+    3,
+    15,
+    15,
+    48,
+    1,
+    49,
+    1,
+    7,
+    1,
+    18,
+    33,
+    48,
+    33,
+    55,
+    33
+   ],
+   "approx": false,
+   "trax": "Table_for_Links_Palettes_Probably"
+  },
+  {
+   "file": "palettes.asm",
+   "cpu": "$8012",
+   "bank": 1,
+   "fileoff": "0x4022",
+   "sem": [
+    "North Castle",
+    "Forest"
+   ],
+   "bytes": [
+    15,
+    55,
+    22,
+    7
+   ],
+   "approx": true,
+   "trax": null
+  },
+  {
+   "file": "palettes.asm",
+   "cpu": "$8052",
+   "bank": 1,
+   "fileoff": "0x4062",
+   "sem": [
+    "Palette for Link in West Hyrule (Grass, Desert, Swamp, Graveyard, Lava)"
+   ],
+   "bytes": [
+    15,
+    39,
+    24,
+    8
+   ],
+   "approx": true,
+   "trax": null
+  },
+  {
+   "file": "palettes.asm",
+   "cpu": "$809E",
+   "bank": 1,
+   "fileoff": "0x40ae",
+   "sem": [
+    "Palette for Link in Forest"
+   ],
+   "bytes": [
+    255,
+    7,
+    55,
+    42
+   ],
+   "approx": true,
+   "trax": "bank1_Palettes_for_Sprites_in_Grass__Desert__Swamp__Graveyard__Lava"
+  },
+  {
+   "file": "palettes.asm",
+   "cpu": "$80AE",
+   "bank": 1,
+   "fileoff": "0x40be",
+   "sem": [
+    "Palette for Link at other locations"
+   ],
+   "bytes": [
+    255,
+    7,
+    55,
+    42
+   ],
+   "approx": true,
+   "trax": "bank1_Palettes_for_Sprites_in_Forest__Palette_for_Link"
+  },
+  {
+   "file": "palettes.asm",
+   "cpu": "$80BE",
+   "bank": 1,
+   "fileoff": "0x40ce",
+   "sem": [
+    "Palette for Link at other locations"
+   ],
+   "bytes": [
+    255,
+    7,
+    55,
+    42
+   ],
+   "approx": true,
+   "trax": "bank1_unknown_palettes_maybe0"
+  },
+  {
+   "file": "palettes.asm",
+   "cpu": "$80CE",
+   "bank": 1,
+   "fileoff": "0x40de",
+   "sem": [
+    "Change palettes at East Hyrule so it doesn't blend with Link's new palette",
+    "Forest"
+   ],
+   "bytes": [
+    255,
+    7,
+    55,
+    42
+   ],
+   "approx": true,
+   "trax": "bank1_unknown_palettes_maybe4"
+  },
+  {
+   "file": "palettes.asm",
+   "cpu": "$8052",
+   "bank": 2,
+   "fileoff": "0x8062",
+   "sem": [
+    "Palette for Link in West Hyrule (Grass, Desert, Swamp, Graveyard, Lava)"
+   ],
+   "bytes": [
+    15,
+    39,
+    24,
+    8
+   ],
+   "approx": true,
+   "trax": null
+  },
+  {
+   "file": "palettes.asm",
+   "cpu": "$809E",
+   "bank": 2,
+   "fileoff": "0x80ae",
+   "sem": [
+    "Palette for Link in Forest"
+   ],
+   "bytes": [
+    255,
+    7,
+    55,
+    42
+   ],
+   "approx": true,
+   "trax": true
+  },
+  {
+   "file": "palettes.asm",
+   "cpu": "$80AE",
+   "bank": 2,
+   "fileoff": "0x80be",
+   "sem": [
+    "Palette for Link at other locations"
+   ],
+   "bytes": [
+    255,
+    7,
+    55,
+    42
+   ],
+   "approx": true,
+   "trax": true
+  },
+  {
+   "file": "palettes.asm",
+   "cpu": "$80BE",
+   "bank": 2,
+   "fileoff": "0x80ce",
+   "sem": [
+    "Palette for Link at other locations"
+   ],
+   "bytes": [
+    255,
+    7,
+    55,
+    42
+   ],
+   "approx": true,
+   "trax": true
+  },
+  {
+   "file": "palettes.asm",
+   "cpu": "$80CE",
+   "bank": 2,
+   "fileoff": "0x80de",
+   "sem": [
+    "Change palettes for Towns"
+   ],
+   "bytes": [
+    255,
+    7,
+    55,
+    42
+   ],
+   "approx": true,
+   "trax": null
+  },
+  {
+   "file": "palettes.asm",
+   "cpu": "$809E",
+   "bank": 3,
+   "fileoff": "0xc0ae",
+   "sem": [],
+   "bytes": [
+    255,
+    7,
+    55,
+    42,
+    255,
+    22,
+    39,
+    48,
+    255,
+    15,
+    22,
+    55,
+    255,
+    15,
+    19,
+    55
+   ],
+   "approx": true,
+   "trax": true
+  },
+  {
+   "file": "palettes.asm",
+   "cpu": "$80AE",
+   "bank": 3,
+   "fileoff": "0xc0be",
+   "sem": [],
+   "bytes": [
+    255,
+    7,
+    55,
+    42
+   ],
+   "approx": true,
+   "trax": true
+  },
+  {
+   "file": "palettes.asm",
+   "cpu": "$80BE",
+   "bank": 3,
+   "fileoff": "0xc0ce",
+   "sem": [],
+   "bytes": [
+    255,
+    7,
+    55,
+    42
+   ],
+   "approx": true,
+   "trax": true
+  },
+  {
+   "file": "palettes.asm",
+   "cpu": "$80CE",
+   "bank": 3,
+   "fileoff": "0xc0de",
+   "sem": [],
+   "bytes": [
+    255,
+    7,
+    55,
+    42
+   ],
+   "approx": true,
+   "trax": null
+  },
+  {
+   "file": "palettes.asm",
+   "cpu": "$80DE",
+   "bank": 3,
+   "fileoff": "0xc0ee",
+   "sem": [
+    "Change palettes for Palaces Type A/B"
+   ],
+   "bytes": [
+    255,
+    7,
+    55,
+    42
+   ],
+   "approx": true,
+   "trax": null
+  },
+  {
+   "file": "palettes.asm",
+   "cpu": "$809E",
+   "bank": 4,
+   "fileoff": "0x100ae",
+   "sem": [],
+   "bytes": [
+    255,
+    7,
+    55,
+    42
+   ],
+   "approx": true,
+   "trax": true
+  },
+  {
+   "file": "palettes.asm",
+   "cpu": "$80AE",
+   "bank": 4,
+   "fileoff": "0x100be",
+   "sem": [],
+   "bytes": [
+    255,
+    7,
+    55,
+    42
+   ],
+   "approx": true,
+   "trax": true
+  },
+  {
+   "file": "palettes.asm",
+   "cpu": "$80BE",
+   "bank": 4,
+   "fileoff": "0x100ce",
+   "sem": [],
+   "bytes": [
+    255,
+    7,
+    55,
+    42
+   ],
+   "approx": true,
+   "trax": true
+  },
+  {
+   "file": "palettes.asm",
+   "cpu": "$80CE",
+   "bank": 4,
+   "fileoff": "0x100de",
+   "sem": [
+    "Great Palace palettes for new Link colours"
+   ],
+   "bytes": [
+    255,
+    7,
+    55,
+    42
+   ],
+   "approx": true,
+   "trax": null
+  },
+  {
+   "file": "palettes.asm",
+   "cpu": "$8036",
+   "bank": 5,
+   "fileoff": "0x14046",
+   "sem": [],
+   "bytes": [
+    15,
+    55,
+    22,
+    7
+   ],
+   "approx": true,
+   "trax": "bank5_Palettes_for_Great_Palace0"
+  },
+  {
+   "file": "palettes.asm",
+   "cpu": "$809E",
+   "bank": 5,
+   "fileoff": "0x140ae",
+   "sem": [],
+   "bytes": [
+    255,
+    7,
+    55,
+    42
+   ],
+   "approx": true,
+   "trax": true
+  },
+  {
+   "file": "palettes.asm",
+   "cpu": "$80AE",
+   "bank": 5,
+   "fileoff": "0x140be",
+   "sem": [],
+   "bytes": [
+    255,
+    7,
+    55,
+    42
+   ],
+   "approx": true,
+   "trax": true
+  },
+  {
+   "file": "palettes.asm",
+   "cpu": "$80B6",
+   "bank": 5,
+   "fileoff": "0x140c6",
+   "sem": [],
+   "bytes": [
+    255,
+    7,
+    22,
+    55,
+    255,
+    0,
+    38,
+    48,
+    255,
+    7,
+    55,
+    42
+   ],
+   "approx": true,
+   "trax": true
+  },
+  {
+   "file": "palettes.asm",
+   "cpu": "$80CE",
+   "bank": 5,
+   "fileoff": "0x140de",
+   "sem": [
+    "Modify Palette PPU transfer for new Link palette"
+   ],
+   "bytes": [
+    255,
+    7,
+    55,
+    42
+   ],
+   "approx": true,
+   "trax": null
+  },
+  {
+   "file": "palettes.asm",
+   "cpu": "$C453",
+   "bank": 7,
+   "fileoff": "0x1c463",
+   "sem": [
+    "Modify Overworld palettes for Link, PAUSE and Roaming Enemies"
+   ],
+   "bytes": [
+    15,
+    7,
+    55,
+    42
+   ],
+   "approx": true,
+   "trax": null
+  },
+  {
+   "file": "palettes.asm",
+   "cpu": "$C46B",
+   "bank": 7,
+   "fileoff": "0x1c47b",
+   "sem": [
+    "Death Flash palette modifications for Anti-seizure measures"
+   ],
+   "bytes": [
+    15,
+    7,
+    55,
+    42,
+    15,
+    48,
+    18,
+    15,
+    15,
+    48,
+    6,
+    18
+   ],
+   "approx": true,
+   "trax": "bank7_Table_for_Overworld_Palettes"
+  },
+  {
+   "file": "palettes.asm",
+   "cpu": "$C9EA",
+   "bank": 7,
+   "fileoff": "0x1c9fa",
+   "sem": [],
+   "bytes": [
+    7,
+    38,
+    7,
+    38,
+    32,
+    197,
+    255
+   ],
+   "approx": true,
+   "trax": "bank7_table11"
+  }
+ ],
+ "title_screen.asm": [
+  {
+   "file": "title_screen.asm",
+   "cpu": "$A7C5",
+   "bank": 5,
+   "fileoff": "0x167d5",
+   "sem": [],
+   "bytes": [
+    47,
+    3,
+    34,
+    40
+   ],
+   "approx": true,
+   "trax": null
+  },
+  {
+   "file": "title_screen.asm",
+   "cpu": "$A7E5",
+   "bank": 5,
+   "fileoff": "0x167f5",
+   "sem": [
+    "Shooting Star sprite priority change to not appear above the letter \"N\" of \"LINK\" ($78)"
+   ],
+   "bytes": [
+    47,
+    5,
+    34,
+    48
+   ],
+   "approx": true,
+   "trax": null
+  },
+  {
+   "file": "title_screen.asm",
+   "cpu": "$A8B9",
+   "bank": 5,
+   "fileoff": "0x168c9",
+   "sem": [
+    "Flip palette mapping for the intro text, so the copyright text in the new row uses the proper colour"
+   ],
+   "bytes": [
+    144
+   ],
+   "approx": false,
+   "trax": null
+  },
+  {
+   "file": "title_screen.asm",
+   "cpu": "$AB19",
+   "bank": 5,
+   "fileoff": "0x16b29",
+   "sem": [
+    "Change palette for the sword and rocks, respectively"
+   ],
+   "bytes": [
+    3,
+    11
+   ],
+   "approx": false,
+   "trax": null
+  },
+  {
+   "file": "title_screen.asm",
+   "cpu": "$AF40",
+   "bank": 5,
+   "fileoff": "0x16f50",
+   "sem": [],
+   "bytes": [
+    15,
+    48,
+    28,
+    6,
+    15,
+    23,
+    15,
+    8
+   ],
+   "approx": true,
+   "trax": null
+  },
+  {
+   "file": "title_screen.asm",
+   "cpu": "$AF54",
+   "bank": 5,
+   "fileoff": "0x16f64",
+   "sem": [
+    "Tile fixes for Title screen new graphics"
+   ],
+   "bytes": [
+    15,
+    23,
+    15,
+    8,
+    15,
+    22,
+    16,
+    48
+   ],
+   "approx": true,
+   "trax": null
+  },
+  {
+   "file": "title_screen.asm",
+   "cpu": "$AF92",
+   "bank": 5,
+   "fileoff": "0x16fa2",
+   "sem": [],
+   "bytes": [
+    25,
+    50
+   ],
+   "approx": true,
+   "trax": null
+  },
+  {
+   "file": "title_screen.asm",
+   "cpu": "$AFD1",
+   "bank": 5,
+   "fileoff": "0x16fe1",
+   "sem": [],
+   "bytes": [
+    187,
+    128,
+    133,
+    135
+   ],
+   "approx": true,
+   "trax": null
+  },
+  {
+   "file": "title_screen.asm",
+   "cpu": "$AFE6",
+   "bank": 5,
+   "fileoff": "0x16ff6",
+   "sem": [],
+   "bytes": [
+    127,
+    129,
+    188,
+    136
+   ],
+   "approx": true,
+   "trax": null
+  },
+  {
+   "file": "title_screen.asm",
+   "cpu": "$AFFA",
+   "bank": 5,
+   "fileoff": "0x1700a",
+   "sem": [],
+   "bytes": [
+    124,
+    253,
+    130,
+    137,
+    139
+   ],
+   "approx": true,
+   "trax": null
+  },
+  {
+   "file": "title_screen.asm",
+   "cpu": "$B01B",
+   "bank": 5,
+   "fileoff": "0x1702b",
+   "sem": [
+    "Title screen flickering tile fix (courtesy of IcePenguin)"
+   ],
+   "bytes": [
+    141,
+    71,
+    80,
+    71,
+    125,
+    131,
+    189,
+    138,
+    140
+   ],
+   "approx": true,
+   "trax": null
+  },
+  {
+   "file": "title_screen.asm",
+   "cpu": "$B04D",
+   "bank": 5,
+   "fileoff": "0x1705d",
+   "sem": [
+    "Left rocks tile fixes (?)"
+   ],
+   "bytes": [],
+   "approx": true,
+   "trax": true
+  },
+  {
+   "file": "title_screen.asm",
+   "cpu": "$B070",
+   "bank": 5,
+   "fileoff": "0x17080",
+   "sem": [],
+   "bytes": [
+    142,
+    142,
+    144,
+    144,
+    142,
+    142,
+    142,
+    142,
+    142,
+    142,
+    142,
+    144,
+    144,
+    144,
+    144,
+    144,
+    144,
+    144,
+    144,
+    142,
+    142,
+    142,
+    142,
+    142,
+    142,
+    144
+   ],
+   "approx": false,
+   "trax": null
+  },
+  {
+   "file": "title_screen.asm",
+   "cpu": "$B093",
+   "bank": 5,
+   "fileoff": "0x170a3",
+   "sem": [],
+   "bytes": [
+    153,
+    153,
+    118,
+    123,
+    144,
+    142,
+    142,
+    142,
+    142,
+    142,
+    144,
+    144,
+    150,
+    149,
+    147,
+    147,
+    147,
+    147,
+    147,
+    147,
+    147,
+    148,
+    150,
+    149,
+    147,
+    147
+   ],
+   "approx": false,
+   "trax": null
+  },
+  {
+   "file": "title_screen.asm",
+   "cpu": "$B0B6",
+   "bank": 5,
+   "fileoff": "0x170c6",
+   "sem": [],
+   "bytes": [
+    153,
+    122,
+    117,
+    118,
+    142,
+    142,
+    142,
+    142,
+    144,
+    144,
+    144,
+    144,
+    147,
+    145,
+    145,
+    145,
+    145,
+    145,
+    145,
+    145,
+    145,
+    145,
+    147,
+    145,
+    146,
+    146
+   ],
+   "approx": false,
+   "trax": null
+  },
+  {
+   "file": "title_screen.asm",
+   "cpu": "$B0D9",
+   "bank": 5,
+   "fileoff": "0x170e9",
+   "sem": [],
+   "bytes": [
+    153,
+    122,
+    119,
+    120,
+    142,
+    144,
+    144,
+    144,
+    144,
+    144,
+    150,
+    147,
+    147,
+    145,
+    151,
+    153,
+    153,
+    153,
+    117,
+    153,
+    117,
+    153,
+    153,
+    153,
+    118,
+    151,
+    152,
+    152,
+    153,
+    153,
+    153,
+    117,
+    42,
+    160,
+    32,
+    153,
+    119,
+    118,
+    119,
+    144,
+    144,
+    144,
+    144,
+    144,
+    144,
+    149,
+    147,
+    146,
+    145,
+    151,
+    116,
+    119,
+    116,
+    153,
+    151,
+    117,
+    116,
+    117,
+    118,
+    152,
+    117,
+    151,
+    117,
+    117,
+    152,
+    152,
+    117,
+    42,
+    192,
+    32,
+    151,
+    120,
+    122,
+    120,
+    150,
+    150,
+    149,
+    147,
+    147,
+    147,
+    145,
+    145,
+    145,
+    145
+   ],
+   "approx": false,
+   "trax": null
+  },
+  {
+   "file": "title_screen.asm",
+   "cpu": "$B139",
+   "bank": 5,
+   "fileoff": "0x17149",
+   "sem": [],
+   "bytes": [
+    152,
+    153,
+    244,
+    121,
+    153,
+    117,
+    42,
+    224,
+    32,
+    153,
+    119,
+    122,
+    119,
+    147,
+    147,
+    146,
+    145,
+    145,
+    145,
+    145,
+    145,
+    145,
+    145,
+    121,
+    118,
+    153
+   ],
+   "approx": false,
+   "trax": null
+  },
+  {
+   "file": "title_screen.asm",
+   "cpu": "$B165",
+   "bank": 5,
+   "fileoff": "0x17175",
+   "sem": [],
+   "bytes": [
+    153,
+    120,
+    119,
+    120,
+    146,
+    145,
+    145,
+    146,
+    145,
+    145,
+    145,
+    145,
+    145,
+    145,
+    145,
+    146,
+    116,
+    119,
+    152
+   ],
+   "approx": false,
+   "trax": null
+  },
+  {
+   "file": "title_screen.asm",
+   "cpu": "$B181",
+   "bank": 5,
+   "fileoff": "0x17191",
+   "sem": [],
+   "bytes": [
+    152,
+    117,
+    120,
+    153,
+    43,
+    32,
+    32,
+    151,
+    120,
+    122,
+    119,
+    146,
+    146,
+    146,
+    146,
+    146,
+    146,
+    145,
+    145,
+    145,
+    145,
+    145,
+    145,
+    121,
+    121,
+    153
+   ],
+   "approx": false,
+   "trax": null
+  },
+  {
+   "file": "title_screen.asm",
+   "cpu": "$B1A6",
+   "bank": 5,
+   "fileoff": "0x171b6",
+   "sem": [],
+   "bytes": [
+    152,
+    117,
+    43,
+    64,
+    32,
+    153,
+    119,
+    122,
+    121,
+    122,
+    119,
+    146,
+    146,
+    146,
+    146,
+    146,
+    146,
+    146,
+    145,
+    145,
+    145,
+    145,
+    146,
+    121,
+    120,
+    152
+   ],
+   "approx": false,
+   "trax": null
+  },
+  {
+   "file": "title_screen.asm",
+   "cpu": "$B1C9",
+   "bank": 5,
+   "fileoff": "0x171d9",
+   "sem": [],
+   "bytes": [
+    152,
+    117,
+    43,
+    96,
+    32,
+    151,
+    120,
+    122,
+    116,
+    153,
+    118,
+    146,
+    146,
+    146,
+    146,
+    146,
+    146,
+    146,
+    146,
+    146,
+    145,
+    145,
+    146
+   ],
+   "approx": false,
+   "trax": null
+  },
+  {
+   "file": "title_screen.asm",
+   "cpu": "$B1EB",
+   "bank": 5,
+   "fileoff": "0x171fb",
+   "sem": [],
+   "bytes": [
+    153,
+    153
+   ],
+   "approx": false,
+   "trax": null
+  }
+ ],
+ "lives_counter.asm": [
+  {
+   "file": "lives_counter.asm",
+   "cpu": "$A156",
+   "bank": 0,
+   "fileoff": "0x2166",
+   "sem": [],
+   "bytes": [],
+   "approx": true,
+   "trax": "LA148"
+  },
+  {
+   "file": "lives_counter.asm",
+   "cpu": "$A15F",
+   "bank": 0,
+   "fileoff": "0x216f",
+   "sem": [
+    "Force Lives counter to print out max number of 9"
+   ],
+   "bytes": [],
+   "approx": true,
+   "trax": "LA148"
+  },
+  {
+   "file": "lives_counter.asm",
+   "cpu": "$AC60",
+   "bank": 0,
+   "fileoff": "0x2c70",
+   "sem": [
+    "Cap Extra Lifes when gaining experience at Max Level for Defend/Life to a max of 9"
+   ],
+   "bytes": [],
+   "approx": true,
+   "trax": true
+  },
+  {
+   "file": "lives_counter.asm",
+   "cpu": "$9FC3",
+   "bank": 0,
+   "fileoff": "0x1fd3",
+   "sem": [],
+   "bytes": [],
+   "approx": true,
+   "trax": "L9FC3"
+  },
+  {
+   "file": "lives_counter.asm",
+   "cpu": "$A8D5",
+   "bank": 0,
+   "fileoff": "0x28e5",
+   "sem": [
+    "Hijack for the life counter screen at Game Over"
+   ],
+   "bytes": [],
+   "approx": true,
+   "trax": null
+  },
+  {
+   "file": "lives_counter.asm",
+   "cpu": "$C3D4",
+   "bank": 7,
+   "fileoff": "0x1c3e4",
+   "sem": [
+    "Visual cap for the life counter screen"
+   ],
+   "bytes": [],
+   "approx": true,
+   "trax": "LC3CB"
+  },
+  {
+   "file": "lives_counter.asm",
+   "cpu": "$FF5E",
+   "bank": 7,
+   "fileoff": "0x1ff6e",
+   "sem": [],
+   "bytes": [],
+   "approx": true,
+   "trax": null
+  }
+ ],
+ "menu_tiles.asm": [
+  {
+   "file": "menu_tiles.asm",
+   "cpu": "$878C",
+   "bank": 0,
+   "fileoff": "0x79c",
+   "sem": [
+    "Change old Arrow tile for new one"
+   ],
+   "bytes": [],
+   "approx": true,
+   "trax": "L8782"
+  },
+  {
+   "file": "menu_tiles.asm",
+   "cpu": "$9F38",
+   "bank": 0,
+   "fileoff": "0x1f48",
+   "sem": [
+    "Change Magic bag tile for new Arrow"
+   ],
+   "bytes": [],
+   "approx": true,
+   "trax": "L9F34"
+  },
+  {
+   "file": "menu_tiles.asm",
+   "cpu": "$A251",
+   "bank": 0,
+   "fileoff": "0x2261",
+   "sem": [
+    "Change Magic bag tile for new Arrow"
+   ],
+   "bytes": [],
+   "approx": true,
+   "trax": "LA243"
+  },
+  {
+   "file": "menu_tiles.asm",
+   "cpu": "$A63D",
+   "bank": 0,
+   "fileoff": "0x264d",
+   "sem": [
+    "Change old Arrow tile for new one"
+   ],
+   "bytes": [],
+   "approx": true,
+   "trax": "LA633"
+  },
+  {
+   "file": "menu_tiles.asm",
+   "cpu": "$A67B",
+   "bank": 0,
+   "fileoff": "0x268b",
+   "sem": [
+    "Change \"x\" in Lives remaining screen to uppercase \"X\""
+   ],
+   "bytes": [],
+   "approx": true,
+   "trax": true
+  },
+  {
+   "file": "menu_tiles.asm",
+   "cpu": "$A991",
+   "bank": 0,
+   "fileoff": "0x29a1",
+   "sem": [
+    "Change Magic bag tile for new Arrow"
+   ],
+   "bytes": [
+    241,
+    252,
+    252
+   ],
+   "approx": true,
+   "trax": null
+  },
+  {
+   "file": "menu_tiles.asm",
+   "cpu": "$CB12",
+   "bank": 7,
+   "fileoff": "0x1cb22",
+   "sem": [
+    "Change Magic bag tile for new Arrow in Continue/Save screen"
+   ],
+   "bytes": [],
+   "approx": true,
+   "trax": "LCAFF"
+  },
+  {
+   "file": "menu_tiles.asm",
+   "cpu": "$FDD6",
+   "bank": 7,
+   "fileoff": "0x1fde6",
+   "sem": [
+    "Move old comma ($9C) for new one ($32) in Continue/Save screen",
+    "Handled by game_over.asm in 'text'",
+    "%org($FE38,7)\t; 0x1FE48"
+   ],
+   "bytes": [
+    156,
+    250
+   ],
+   "approx": true,
+   "trax": null
+  }
+ ],
+ "menu_tweaks.asm": [
+  {
+   "file": "menu_tweaks.asm",
+   "cpu": "$CA85",
+   "bank": 7,
+   "fileoff": "0x1ca95",
+   "sem": [
+    "Main File Select changes"
+   ],
+   "bytes": [],
+   "approx": true,
+   "trax": "LCA85"
+  },
+  {
+   "file": "menu_tweaks.asm",
+   "cpu": "$B281",
+   "bank": 5,
+   "fileoff": "0x17291",
+   "sem": [],
+   "bytes": [],
+   "approx": true,
+   "trax": "LB27B"
+  },
+  {
+   "file": "menu_tweaks.asm",
+   "cpu": "$B296",
+   "bank": 5,
+   "fileoff": "0x172a6",
+   "sem": [],
+   "bytes": [],
+   "approx": true,
+   "trax": "LB28B"
+  },
+  {
+   "file": "menu_tweaks.asm",
+   "cpu": "$B303",
+   "bank": 5,
+   "fileoff": "0x17313",
+   "sem": [],
+   "bytes": [
+    62,
+    86,
+    110,
+    140,
+    164
+   ],
+   "approx": true,
+   "trax": "LB303"
+  },
+  {
+   "file": "menu_tweaks.asm",
+   "cpu": "$B692",
+   "bank": 5,
+   "fileoff": "0x176a2",
+   "sem": [
+    "nop #80"
+   ],
+   "bytes": [],
+   "approx": true,
+   "trax": "LB692"
+  },
+  {
+   "file": "menu_tweaks.asm",
+   "cpu": "$B727",
+   "bank": 5,
+   "fileoff": "0x17737",
+   "sem": [],
+   "bytes": [],
+   "approx": true,
+   "trax": "LB727"
+  },
+  {
+   "file": "menu_tweaks.asm",
+   "cpu": "$B750",
+   "bank": 5,
+   "fileoff": "0x17760",
+   "sem": [],
+   "bytes": [],
+   "approx": true,
+   "trax": "LB74B"
+  },
+  {
+   "file": "menu_tweaks.asm",
+   "cpu": "$B8C4",
+   "bank": 5,
+   "fileoff": "0x178d4",
+   "sem": [],
+   "bytes": [],
+   "approx": true,
+   "trax": "LB8C4"
+  },
+  {
+   "file": "menu_tweaks.asm",
+   "cpu": "$BCDA",
+   "bank": 5,
+   "fileoff": "0x17cea",
+   "sem": [
+    "Register your name",
+    "Alphabet box",
+    "##########################################################"
+   ],
+   "bytes": [
+    33,
+    237,
+    3,
+    244,
+    244,
+    244,
+    34,
+    4,
+    1,
+    202,
+    34,
+    5,
+    87,
+    203,
+    34,
+    28,
+    1,
+    202,
+    34,
+    36,
+    201,
+    204,
+    34,
+    60,
+    201,
+    204,
+    35,
+    68,
+    1,
+    202,
+    35,
+    69,
+    87,
+    203,
+    35,
+    92,
+    1,
+    202
+   ],
+   "approx": false,
+   "trax": true
+  },
+  {
+   "file": "menu_tweaks.asm",
+   "cpu": "$B596",
+   "bank": 5,
+   "fileoff": "0x175a6",
+   "sem": [
+    "nop #18"
+   ],
+   "bytes": [],
+   "approx": true,
+   "trax": "LB596"
+  },
+  {
+   "file": "menu_tweaks.asm",
+   "cpu": "$BBF5",
+   "bank": 5,
+   "fileoff": "0x17c05",
+   "sem": [
+    "Main menu palette",
+    "##########################################################"
+   ],
+   "bytes": [
+    63,
+    0,
+    32,
+    15,
+    48,
+    18,
+    22,
+    15,
+    0,
+    2,
+    6,
+    15,
+    16,
+    0,
+    16,
+    15,
+    48,
+    48,
+    48,
+    15,
+    7,
+    55,
+    42,
+    15,
+    22,
+    39,
+    48,
+    15,
+    7,
+    39,
+    26,
+    15,
+    39,
+    39,
+    15,
+    255
+   ],
+   "approx": true,
+   "trax": "bank5_Table_for_some_palettes"
+  },
+  {
+   "file": "menu_tweaks.asm",
+   "cpu": "$B425",
+   "bank": 5,
+   "fileoff": "0x17435",
+   "sem": [
+    "nop #13",
+    "##########################################################"
+   ],
+   "bytes": [],
+   "approx": true,
+   "trax": "bank5_code25"
+  },
+  {
+   "file": "menu_tweaks.asm",
+   "cpu": "$B780",
+   "bank": 6,
+   "fileoff": "0x1b790",
+   "sem": [
+    "lda #$00\t; Cursor default position",
+    "sta $19"
+   ],
+   "bytes": [],
+   "approx": true,
+   "trax": null
+  },
+  {
+   "file": "menu_tweaks.asm",
+   "cpu": "$B759",
+   "bank": 5,
+   "fileoff": "0x17769",
+   "sem": [],
+   "bytes": [],
+   "approx": true,
+   "trax": "LB74B"
+  },
+  {
+   "file": "menu_tweaks.asm",
+   "cpu": "$B86C",
+   "bank": 5,
+   "fileoff": "0x1787c",
+   "sem": [
+    "File Selection Palettes for Link"
+   ],
+   "bytes": [],
+   "approx": true,
+   "trax": "LB85F"
+  },
+  {
+   "file": "menu_tweaks.asm",
+   "cpu": "$BC08",
+   "bank": 5,
+   "fileoff": "0x17c18",
+   "sem": [
+    "File Selection Text and Tiles/Sprites"
+   ],
+   "bytes": [
+    15,
+    7,
+    55,
+    42
+   ],
+   "approx": true,
+   "trax": null
+  },
+  {
+   "file": "menu_tweaks.asm",
+   "cpu": "$BC3B",
+   "bank": 5,
+   "fileoff": "0x17c4b",
+   "sem": [
+    "Rename REGISTER YOUR NAME to COPY SAVE"
+   ],
+   "bytes": [
+    32,
+    199,
+    6,
+    186,
+    231,
+    218,
+    230,
+    222,
+    186,
+    32,
+    210,
+    7,
+    186,
+    229,
+    222,
+    239,
+    222,
+    229,
+    186,
+    33,
+    16,
+    11,
+    201,
+    186,
+    208,
+    244,
+    250,
+    186,
+    208,
+    244,
+    248,
+    186,
+    208,
+    33,
+    112,
+    11,
+    201,
+    186,
+    208,
+    244,
+    250,
+    186,
+    208,
+    244,
+    248,
+    186,
+    208,
+    33,
+    208,
+    11,
+    201,
+    186,
+    208,
+    244,
+    250,
+    186,
+    208,
+    244,
+    248,
+    186,
+    208
+   ],
+   "approx": false,
+   "trax": true
+  },
+  {
+   "file": "menu_tweaks.asm",
+   "cpu": "$BC78",
+   "bank": 5,
+   "fileoff": "0x17c88",
+   "sem": [
+    "Rename ELIMINATION MODE to ERASE SAVE FILE"
+   ],
+   "bytes": [
+    34,
+    69,
+    18,
+    220,
+    232,
+    233,
+    242,
+    244,
+    236,
+    218,
+    239,
+    222,
+    244,
+    244,
+    244,
+    244,
+    244,
+    244,
+    244,
+    244,
+    244,
+    235,
+    222,
+    224,
+    226,
+    236,
+    237,
+    222,
+    235,
+    244,
+    242,
+    232,
+    238,
+    235,
+    244,
+    231,
+    218,
+    230,
+    222
+   ],
+   "approx": true,
+   "trax": true
+  },
+  {
+   "file": "menu_tweaks.asm",
+   "cpu": "$BC9F",
+   "bank": 5,
+   "fileoff": "0x17caf",
+   "sem": [
+    "Change \"-\" to dash \"/\" in REGISTER NAME"
+   ],
+   "bytes": [
+    34,
+    165,
+    16,
+    222,
+    235,
+    218,
+    236,
+    222,
+    244,
+    236,
+    218,
+    239,
+    222,
+    244,
+    244,
+    244,
+    244,
+    244,
+    244,
+    222,
+    229,
+    226,
+    230,
+    226,
+    231,
+    218,
+    237,
+    226,
+    232,
+    231,
+    244,
+    230,
+    232,
+    221,
+    222
+   ],
+   "approx": true,
+   "trax": true
+  },
+  {
+   "file": "menu_tweaks.asm",
+   "cpu": "$BD3B",
+   "bank": 5,
+   "fileoff": "0x17d4b",
+   "sem": [
+    "Change \"-\" to dash \"/\" in ELIMINATION MODE"
+   ],
+   "bytes": [
+    206
+   ],
+   "approx": false,
+   "trax": true
+  },
+  {
+   "file": "menu_tweaks.asm",
+   "cpu": "$BD8F",
+   "bank": 5,
+   "fileoff": "0x17d9f",
+   "sem": [],
+   "bytes": [
+    206
+   ],
+   "approx": false,
+   "trax": null
+  }
+ ],
+ "panes.asm": [
+  {
+   "file": "panes.asm",
+   "cpu": "$9B24",
+   "bank": 0,
+   "fileoff": "0x1b34",
+   "sem": [
+    "Items base X position"
+   ],
+   "bytes": [],
+   "approx": true,
+   "trax": "L9B19"
+  },
+  {
+   "file": "panes.asm",
+   "cpu": "$9B2C",
+   "bank": 0,
+   "fileoff": "0x1b3c",
+   "sem": [
+    "Pointers for Pause pane assets"
+   ],
+   "bytes": [],
+   "approx": true,
+   "trax": "DECIDE_IF_DRAW_ITEMS_WHICH_LINK_HAS_ON_SPELL_PAUSE_PANE_SCREEN"
+  },
+  {
+   "file": "panes.asm",
+   "cpu": "$9B5A",
+   "bank": 0,
+   "fileoff": "0x1b6a",
+   "sem": [
+    "Level pane tile mapping pointers"
+   ],
+   "bytes": [
+    0,
+    120,
+    252,
+    120,
+    252,
+    120,
+    252,
+    120,
+    252,
+    120,
+    252,
+    120,
+    252,
+    120,
+    252,
+    120
+   ],
+   "approx": true,
+   "trax": "Pointer_Table_for_Panes"
+  },
+  {
+   "file": "panes.asm",
+   "cpu": "$9B80",
+   "bank": 0,
+   "fileoff": "0x1b90",
+   "sem": [
+    "Tile mappings for Level-Up pane"
+   ],
+   "bytes": [
+    0,
+    120,
+    196,
+    120,
+    154,
+    120,
+    10,
+    121,
+    252,
+    120,
+    170,
+    155,
+    224,
+    120,
+    224,
+    120,
+    182,
+    120,
+    182,
+    120,
+    10,
+    121,
+    212,
+    155,
+    10,
+    121,
+    184,
+    155,
+    226,
+    155,
+    10,
+    121,
+    238,
+    120,
+    170,
+    155,
+    210,
+    120,
+    168,
+    120,
+    254,
+    155,
+    10,
+    121,
+    170,
+    155
+   ],
+   "approx": true,
+   "trax": "Pointer_table_for_Panes_tile_mappings"
+  },
+  {
+   "file": "panes.asm",
+   "cpu": "$9BAA",
+   "bank": 0,
+   "fileoff": "0x1bba",
+   "sem": [],
+   "bytes": [
+    202,
+    202
+   ],
+   "approx": true,
+   "trax": "LevelUp_Pane_tile_mappings"
+  },
+  {
+   "file": "panes.asm",
+   "cpu": "$A349",
+   "bank": 0,
+   "fileoff": "0x2359",
+   "sem": [
+    "Tile mappings for Pause pane"
+   ],
+   "bytes": [],
+   "approx": true,
+   "trax": "LA349"
+  },
+  {
+   "file": "panes.asm",
+   "cpu": "$9C1A",
+   "bank": 0,
+   "fileoff": "0x1c2a",
+   "sem": [],
+   "bytes": [
+    202,
+    202,
+    203,
+    203,
+    203,
+    202
+   ],
+   "approx": true,
+   "trax": "SpellMenu_Pane__SpellText"
+  }
+ ]
+}

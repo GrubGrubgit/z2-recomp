@@ -65,3 +65,34 @@ identical; then native-parity the save/load paths through the tracer.
 - TEXT.md: bank-3 dialog layout + encoding stats + Redux rewrite.
 - NEXT: static lift (gen_bank/lift per bank, tentries from DISPATCH
   tables), engine bring-up, variant-conditional blobs.
+
+## 4. Redux data blocks + text table (2026-12-02, in-repo)
+
+- tools/re/z2-redux-blocks.json: every Redux data hook with file offset +
+  semantics (palettes, enemies, songs, HUD/story/credits). 47/48 pure-data
+  blocks byte-exact vs z2-redux-v3.nes (the lift target).
+- tools/re/z2-text-table.json: 98 dialog texts, tbl-encoded, 98/98
+  byte-exact vs v3 ROM. Chunks $A380 (text_00-73) + $B810 (text_74-97);
+  pointers $AFBE (west, 52) + $B026 (east, 46). See TEXT.md.
+- KNOWN SKEW: game_over.asm $FE11 in current upstream source rewrites the
+  SAVE text; the v3 lift target still has vanilla GAME text. The block
+  stores both (v3_rom_bytes + decoded v3_text + version_skew flag). Pack
+  work must use v3 bytes until the lift rebases.
+- Trax labels attached where trivially found; gaps are Trax coverage gaps
+  (bank1 $94xx enemy tables etc.) where the Redux comment is the doc.
+- Reference clones (Trax z2disassembly, Zelda2-Redux @18c3e21) stay OUTSIDE
+  the repos (read-only map, never vendored).
+
+## 5. Open work (NOT handoff-ready)
+
+- Banks 2/3/4: DTAB-listed, never executed (no palace/town reached),
+  NOT lifted. Trap-driven on first hit.
+- Base variant menus need separate tape timings (blocked).
+- Room-2 timing divergence open (engine ~2 frames early by scroll onset;
+  D6D8 Y=0x0C 95AD garbage vs HW 28-class). Cycle-timing work, not lift.
+- Engine tape cap was 8192 walls (inputs past wall 8191 silently dropped,
+  voiding all long-tape evidence). Fixed 2026-12-02 to 65536 in
+  tools/engine/engine_main.c + rebuilt build/engine/combined.c; short
+  smoke re-proven (start600 500, walkR1 1500 wall 2260, walkL2 2600 wall
+  2990, Smart 8000 wall 15276, all traps=0). Long tapes (walkR7, PitO23)
+  need reruns before any claim.
