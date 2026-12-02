@@ -86,7 +86,7 @@ identical; then native-parity the save/load paths through the tracer.
 ## 5. Open work (NOT handoff-ready)
 
 - Palace/town runtime: no palace/town reached on either variant (banks
-  2/3/4 never execute; no new dispatch vectors). Trap-driven on first hit.
+  2/3/4 never execute; no new dispatch vectors). Trap-driven on first hit. Entry decoded (E079/E070, both lifted): tile 07/F0/0A + Up + 0479==0 -> area 16; Right-held probes failed by construction (0479 was 0B). Next: stationary Up where 0479==0.
 - Base menus SOLVED: fresh-SRAM file menu forces cursor to REGISTER
   ($1A=07, Down is a no-op); Start@480 -> register ($736=01), 8x A
   letters, 3x Select to row 03, Start@760/860 to load gameplay
