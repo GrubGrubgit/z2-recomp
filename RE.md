@@ -86,7 +86,7 @@ identical; then native-parity the save/load paths through the tracer.
 ## 5. Open work (NOT handoff-ready)
 
 - Palace/town runtime: no palace/town reached on either variant (banks
-  2/3/4 never execute; no new dispatch vectors). Trap-driven on first hit. Entry decoded (E079/E070, both lifted): tile 07/F0/0A + Up + 0479==0 -> area 16; Right-held probes failed by construction (0479 was 0B). Next: stationary Up where 0479==0.
+  2/3/4 never execute; no new dispatch vectors). Trap-driven on first hit. Entry path mapped 2026-12-02 (probes 5-7, throwaway builds, deleted): E070->E079 runs per enemy slot (bank0 callers L931E/L9395); E079 compares $03 vs banked table $851A+ and reaches LE0E6 (INC $075B, area $0736=$16) only on match -- LE0E6 itself is unconditional, no Up/0479 branch in-chain. In side-view (bank1 mapped at E079, verified live) the table is $851A/B/C/D=$00, $851F=$60, so the door needs E079-time $03==$00; 748 sampled E079 calls (walkR1 room-0) show $03 in {50,85,40,8B,0C,03} from producers LEB1D/LEB20-shared-STA ($40 const or [($0E)+Y] entity-table byte) and FF-loop leftovers -- never $00/$60 (last-writer-pc logged per call). $075B==$00 in all 9602 snaps across O27/P29b/O23 out to the 26607 frontier: the door never fires on any reached path. The old tile-07/F0/0A + Up + $0479==0 story is SUPERSEDED (wrong bytes, no such branch in-chain; $0479 is general side-view state, read 10x + INC in bank0). Next: caller-side gates above L931E/L9395 ($F7/$0479 context), bank-at-E079 + $03 range in far-east areas, entity-table mining for a $03==$00 producer.
 - Base menus SOLVED: fresh-SRAM file menu forces cursor to REGISTER
   ($1A=07, Down is a no-op); Start@480 -> register ($736=01), 8x A
   letters, 3x Select to row 03, Start@760/860 to load gameplay
