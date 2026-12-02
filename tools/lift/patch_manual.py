@@ -1,19 +1,25 @@
-# Manual hand-patches re-applied after every relift (mkpilot.sh does NOT include them).
-# - SRAM: bank7 L6C60 call-site -> b5_entry_A5A1 (ROM routine copied to $6C60 at runtime)
+# Manual hand-patches re-applied after every relift (mkpilot.sh auto-runs this script).
+# - SRAM (redux only): bank7 L6C60 call-site -> b5_entry_A5A1 (ROM routine copied to $6C60 at runtime)
 # - EB20: true-overlap lda ($0E),y / sta $03 / rts (mid-BIT entry)
 # - 82F9: true-overlap LDX #$02 tail into L82FB (mid-CMP entry; same shape as 8358)
 import os
+import sys
+VARIANT = sys.argv[1] if len(sys.argv) > 1 else "redux"
 H = os.path.join(os.path.dirname(__file__), 'build')
-# SRAM
 p = os.path.join(H, 'bank7.c')
-s = open(p).read()
-anchor = 'static void b7_L6C60(void);'
-assert s.count(anchor) == 1, 'sram anchor'
-s = s.replace(anchor, 'static void b5_entry_A5A1(void);\n' + anchor)
-old = 'b7_L6C60(); return;'
-assert s.count(old) == 1, 'sram site'
-open(p, 'w').write(s.replace(old, 'b5_entry_A5A1(); return;'))
-print('sram patched')
+# SRAM (redux only: base has no SRAM-copied routine; no 6C60/A5A1)
+if VARIANT == "redux":
+    s = open(p).read()
+    anchor = 'static void b7_L6C60(void);'
+    assert s.count(anchor) == 1, 'sram anchor'
+    s = s.replace(anchor, 'static void b5_entry_A5A1(void);\n' + anchor)
+    old = 'b7_L6C60(); return;'
+    assert s.count(old) == 1, 'sram site'
+    open(p, 'w').write(s.replace(old, 'b5_entry_A5A1(); return;'))
+    print('sram patched')
+else:
+    print('sram skipped (base has no 6C60/A5A1)')
+
 # EB20
 src = open(p).read()
 old = 'static void b7_LEB20(void) { __builtin_trap(); }'

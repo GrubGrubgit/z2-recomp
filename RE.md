@@ -85,24 +85,30 @@ identical; then native-parity the save/load paths through the tracer.
 
 ## 5. Open work (NOT handoff-ready)
 
-- Banks 2/3/4: DTAB-listed, never executed (no palace/town reached),
-  NOT lifted. Trap-driven on first hit.
-- Base variant menus need separate tape timings (blocked).
+- Palace/town runtime: no palace/town reached on either variant (banks
+  2/3/4 never execute; no new dispatch vectors). Trap-driven on first hit.
+- Base menus SOLVED: fresh-SRAM file menu forces cursor to REGISTER
+  ($1A=07, Down is a no-op); Start@480 -> register ($736=01), 8x A
+  letters, 3x Select to row 03, Start@760/860 to load gameplay
+  ($736=$11, PC $D5C2). Tapes z2_base_reg/walkR1/walkL2/smart committed.
 - Room-2 timing divergence open (engine ~2 frames early by scroll onset;
   D6D8 Y=0x0C 95AD garbage vs HW 28-class). Cycle-timing work, not lift.
 - Engine tape cap was 8192 walls (inputs past wall 8191 silently dropped,
   voiding all long-tape evidence). Fixed 2026-12-02 to 65536 in
-  tools/engine/engine_main.c + rebuilt build/engine/combined.c; short
-  smoke re-proven (start600 500, walkR1 1500 wall 2260, walkL2 2600 wall
-  2990, Smart 8000 wall 15276, all traps=0). Long tapes (walkR7, PitO23)
-  need reruns before any claim.
+  tools/engine/engine_main.c + rebuilt build/engine/combined.c.
+  Re-proven on the fixed engine, all traps=0: start600 500 (603),
+  walkR1 1500 (2260), walkL2 2600 (2990), Smart 8000 (15276),
+  walkR7 10000 (10461), PitO23 22000 (22461).
 
-## 6. Banks 2/3/4 statically lifted (2026-12-02, redux only)
+## 6. Banks 2/3/4 statically lifted (2026-12-02, both variants)
 
-All 8 banks now lift; gen/bank2.c (ELN 111), bank3.c (243), bank4.c
-(215). Banks 2/3/4 never execute in any tape (no palace/town reached),
-so their runtime dispatch is honest trap stubs; everything statically
-known is real lifted code. addrmap 2275 -> 2843.
+All 8 banks now lift on both variants. Redux: gen/bank2.c (ELN 111),
+bank3.c (243), bank4.c (215), addrmap 2275 -> 2843. Base:
+gen-base/bank2.c (ELN 110), bank3.c (243), bank4.c (215),
+addrmap 2010 -> 2600 (5-bank) -> 2600 (8-bank). Banks 2/3/4 never
+execute in any tape (no palace/town reached), so their runtime
+dispatch is honest trap stubs; everything statically known is real
+lifted code.
 
 - Bank3 dialog dispatch is REAL: $B480 reads the $B44E word table and
   JMP ($0002). The 10 unique table targets (B4A3 B4EE B518 B54E B560
@@ -134,13 +140,22 @@ known is real lifted code. addrmap 2275 -> 2843.
   (bank3: 80FA-8101 814B-8154 8186-818B 90B2-911F 9120-912F 9130-973F
   9C5A-9C6C 9CA9-9CAB; bank4: 8265-826C 834E-9942 996A-996A; bank2:
   967E-967E + 83A1-83A1).
-- Base variant keeps the 5-bank lift: its bank3 bytes differ (dialog
-  rewrite) so the redux EXCL addresses do not transfer. Base banks 2-4
-  lift when base menu work lands.
+- Base banks 2-4 lift with the same EXCL bounds (regions byte-identical
+  to redux except the bank3 dialog rewrite + bank4 same-extent content
+  shifts; bounds verified identical-or-same-extent). vec-base.txt mirrors
+  vec-redux.txt (000E 0/1/5/7 + 0002 3 dialog table, base row counts 6).
+  dtab-base.txt routes C81C/C918/C92D to bank1 (tracer bank-tag proof).
+  Base has no SRAM-copied routine (no 6C60/A5A1): patch_manual.py skips
+  the SRAM site on base, EB20+82F9 apply to both.
 
 ## 7. Smoke on the 8-bank build (2026-12-02, fixed 65536 tape cap)
 
-start600 500 (wall 603), walkR1 1500 (wall 2260), walkL2 2600
+Redux: start600 500 (wall 603), walkR1 1500 (wall 2260), walkL2 2600
 (wall 2990), Smart 8000 (wall 15276), walkR7 10000 (wall 10461),
 PitO23 22000 (wall 22461): all traps=0, walls identical to the 5-bank
 runs (no behavior change from the 3 added banks).
+
+Base (8-bank, VARIANT unset): reg 1000 (wall 1201), walkR1 1500
+(wall 2201), walkL2 3000 (wall 5201), smart 8060 (wall 15354):
+all traps=0. Base walls are self-consistent across 5-bank and 8-bank
+builds (R1 2201, L2 5201-class, smart 15354).
