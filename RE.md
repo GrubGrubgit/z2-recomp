@@ -91,8 +91,20 @@ identical; then native-parity the save/load paths through the tracer.
   ($1A=07, Down is a no-op); Start@480 -> register ($736=01), 8x A
   letters, 3x Select to row 03, Start@760/860 to load gameplay
   ($736=$11, PC $D5C2). Tapes z2_base_reg/walkR1/walkL2/smart committed.
-- Room-2 timing divergence open (engine ~2 frames early by scroll onset;
-  D6D8 Y=0x0C 95AD garbage vs HW 28-class). Cycle-timing work, not lift.
+- Room-2 timing (engine ~2f early by scroll onset, established ~964-966
+  when engine exits the C010/A73D vblank wait while HW spins with zero
+  productive work). CLOSED 2026-12-02, no lift bug:
+  D120 exit mix identical (strict SKIP/DEC alternation, 9-entry/2-wall
+  $0740 countdown via 9A04); DEC walls align under E1 (eng odd W <-> HW
+  even W+1); $0740/$0722/$0736 match. The $0725 post-NMI 02 vs frame-end
+  01 is pure sampling phase (probe3 WR census + probe4 NMI-seq/cycle merge:
+  engine per-NMI order is [countdown C119/C12C] then [9B0F/02 x2, D158/02
+  tail] ending 02; HW tracer frames delimit at scan 0 so each frame holds
+  [prev-NMI 02-tail | this-NMI countdown-head] ending 01 -- same cyclic
+  order, same sites and values). Genuine residual: engine NMI goes
+  period-2 from wall 968 (HW period-1); resume at reg2000.7/vblank edge
+  logging around 966-972, not $07xx timers. Probes were throwaway
+  home-temp builds (deleted); no lift changes.
 - Engine tape cap was 8192 walls (inputs past wall 8191 silently dropped,
   voiding all long-tape evidence). Fixed 2026-12-02 to 65536 in
   tools/engine/engine_main.c + rebuilt build/engine/combined.c.
