@@ -682,7 +682,6 @@ static void b7_L9764(void);
 static void b7_L9A46(void);
 static void b7_L9D54(void);
 static void b7_LA7AB(void);
-static void b7_LA900(void);
 static void b7_LAB10(void);
 static void b7_LAB14(void);
 static void b7_LB082(void);
@@ -702,6 +701,7 @@ static void b0_entry_99E6(void);
 static void b0_entry_9A04(void);
 static void b0_entry_9D91(void);
 static void b0_entry_A6D2(void);
+static void b0_entry_A900(void);
 static void b0_entry_AA08(void);
 static void b0_entry_AA40(void);
 static void b1_entry_83CF(void);
@@ -744,11 +744,13 @@ static void b1_entry_95AD(void);
 static void b1_entry_9625(void);
 static void b1_entry_9631(void);
 static void b1_entry_963E(void);
+static void b1_entry_9789(void);
 static void b1_entry_984E(void);
 static void b1_entry_992F(void);
 static void b1_entry_994F(void);
 static void b1_entry_9972(void);
 static void b1_entry_9A15(void);
+static void b1_entry_9C43(void);
 static void b1_entry_9D69(void);
 static void b5_entry_A6E5(void);
 static void b5_entry_A6F0(void);
@@ -3077,7 +3079,7 @@ nmi_poll("b7_LC436");
 cycles += 6;
 stk[S] = 0xC4; S = (uint8_t)(S - 1);
 stk[S] = 0x38; S = (uint8_t)(S - 1);
-b7_LA900();
+b0_entry_A900();
 S = (uint8_t)(S + 2);
 nmi_pc = 0xC439;
 nmi_poll("b7_LC436");
@@ -26029,7 +26031,6 @@ static void b7_L9764(void) { __builtin_trap(); }
 static void b7_L9A46(void) { __builtin_trap(); }
 static void b7_L9D54(void) { __builtin_trap(); }
 static void b7_LA7AB(void) { __builtin_trap(); }
-static void b7_LA900(void) { __builtin_trap(); }
 static void b7_LAB10(void) { __builtin_trap(); }
 static void b7_LAB14(void) { __builtin_trap(); }
 static void b7_LB082(void) { __builtin_trap(); }
@@ -26106,11 +26107,13 @@ case 0x95AD: b1_entry_95AD(); break;
 case 0x9625: b1_entry_9625(); break;
 case 0x9631: b1_entry_9631(); break;
 case 0x963E: b1_entry_963E(); break;
+case 0x9789: b1_entry_9789(); break;
 case 0x984E: b1_entry_984E(); break;
 case 0x992F: b1_entry_992F(); break;
 case 0x994F: b1_entry_994F(); break;
 case 0x9972: b1_entry_9972(); break;
 case 0x9A15: b1_entry_9A15(); break;
+case 0x9C43: b1_entry_9C43(); break;
 case 0x9D69: b1_entry_9D69(); break;
 case 0xA6E5: b5_entry_A6E5(); break;
 case 0xA6F0: b5_entry_A6F0(); break;

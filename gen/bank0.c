@@ -387,6 +387,8 @@ static void b0_LA726(void);
 static void b0_LA886(void);
 static void b0_LA888(void);
 static void b0_LA88D(void);
+static void b0_LA90E(void);
+static void b0_LA912(void);
 static void b0_LA92B(void);
 static void b0_LAA28(void);
 static void b0_LAA36(void);
@@ -574,6 +576,7 @@ static void b0_entry_A85A(void);
 static void b0_entry_A869(void);
 static void b0_entry_A8A0(void);
 static void b0_entry_A8F0(void);
+static void b0_entry_A900(void);
 static void b0_entry_A920(void);
 static void b0_entry_AA08(void);
 static void b0_entry_AA40(void);
@@ -20943,6 +20946,64 @@ cycles += 6;
 return;
 nmi_pc = 0xA8FB;
 nmi_poll("b0_entry_A8F0");
+}
+static void __attribute__((used)) b0_entry_A900(void) {
+nmi_pc = 0xA900;
+nmi_poll("b0_entry_A900");
+X = RD(0x0707); setZN(X);
+cycles += 4;
+nmi_pc = 0xA903;
+nmi_poll("b0_entry_A900");
+{ uint8_t _m = 0x00; uint8_t _r = (uint8_t)(X - _m); P = (uint8_t)((P & 0x7C) | (X >= _m ? 1 : 0) | (_r == 0 ? 2 : 0) | (_r & 0x80)); }
+cycles += 2;
+nmi_pc = 0xA905;
+nmi_poll("b0_entry_A900");
+cycles += 2;
+if ((!(P & 0x02))) { cycles += 1; b0_LA90E(); return; }
+nmi_pc = 0xA907;
+nmi_poll("b0_entry_A900");
+X = RD(0x0706); setZN(X);
+cycles += 4;
+nmi_pc = 0xA90A;
+nmi_poll("b0_entry_A900");
+{ uint8_t _m = 0x02; uint8_t _r = (uint8_t)(X - _m); P = (uint8_t)((P & 0x7C) | (X >= _m ? 1 : 0) | (_r == 0 ? 2 : 0) | (_r & 0x80)); }
+cycles += 2;
+nmi_pc = 0xA90C;
+nmi_poll("b0_entry_A900");
+cycles += 2;
+if (((P & 0x02))) { cycles += 1; b0_LA912(); return; }
+nmi_pc = 0xA90E;
+nmi_poll("b0_entry_A900");
+b0_LA90E();
+return;
+}
+static void __attribute__((used)) b0_LA90E(void) {
+nmi_pc = 0xA90E;
+nmi_poll("b0_LA90E");
+WR(0x075F, A);
+cycles += 4;
+nmi_pc = 0xA911;
+nmi_poll("b0_LA90E");
+cycles += 6;
+return;
+nmi_pc = 0xA912;
+nmi_poll("b0_LA90E");
+}
+static void __attribute__((used)) b0_LA912(void) {
+nmi_pc = 0xA912;
+nmi_poll("b0_LA912");
+A = 0x08; setZN(A);
+cycles += 2;
+nmi_pc = 0xA914;
+nmi_poll("b0_LA912");
+WR(0x075F, A);
+cycles += 4;
+nmi_pc = 0xA917;
+nmi_poll("b0_LA912");
+cycles += 6;
+return;
+nmi_pc = 0xA918;
+nmi_poll("b0_LA912");
 }
 static void __attribute__((used)) b0_entry_A920(void) {
 nmi_pc = 0xA920;
