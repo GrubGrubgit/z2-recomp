@@ -60,6 +60,8 @@ def split_mem(arg):
         assert j > 0, 'bad indirect: ' + arg
         inner = arg[1:j].strip()
         sfx = arg[j+1:].strip()
+        if sfx == '' and inner.lower().endswith(',x'):
+            return ('indx', addr_of(inner[:-2]), 'X')
         assert sfx in (',y', ',x'), 'bad indirect suffix: ' + arg
         return ('ind', addr_of(inner), 'Y' if sfx == ',y' else 'X')
     low = arg.lower()
@@ -74,6 +76,8 @@ def rd_of(arg):
         if idx == 'Y':
             return 'RD((uint16_t)(_cycpp + Y))'
         return 'RD((uint16_t)(RD(%s) | ((uint16_t)RD((uint16_t)((%s + 1) & 0xFF)) << 8)) + %s)' % (base, base, idx)
+    if kind == 'indx':
+        return 'RD((uint16_t)(RD((uint16_t)((%s + X) & 0xFF)) | ((uint16_t)RD((uint16_t)((%s + X + 1) & 0xFF)) << 8)))' % (base, base)
     if idx is not None:
         return 'RD((uint16_t)(%s + %s))' % (base, idx)
     return 'RD(%s)' % base
@@ -81,6 +85,8 @@ def wr_of(arg, val):
     kind, base, idx = split_mem(arg)
     if kind == 'ind':
         return 'WR((uint16_t)(RD(%s) | ((uint16_t)RD((uint16_t)((%s + 1) & 0xFF)) << 8)) + %s, %s);' % (base, base, idx, val)
+    if kind == 'indx':
+        return 'WR((uint16_t)(RD((uint16_t)((%s + X) & 0xFF)) | ((uint16_t)RD((uint16_t)((%s + X + 1) & 0xFF)) << 8)), %s);' % (base, base, val)
     if idx is not None:
         return 'WR((uint16_t)(%s + %s), %s);' % (base, idx, val)
     return 'WR(%s, %s);' % (base, val)
@@ -137,6 +143,8 @@ def mem_mode(arg):
         assert j > 0, 'bad indirect: ' + arg
         inner = a[1:j].strip()
         sfx = a[j+1:].strip()
+        if sfx == '' and inner.lower().endswith(',x'):
+            return (False, 'indx', 'X', num_of_expr(inner[:-2]))
         assert sfx in (',y', ',x'), 'bad indirect suffix: ' + arg
         return (False, 'ind', 'Y' if sfx == ',y' else 'X', num_of_expr(inner))
     low = a.lower()
@@ -178,6 +186,9 @@ def cyc_pre(op, arg):
             if op in STORE_OPS:
                 return ['cycles += 6;']
             return ['cycles += 5;']
+        if kind == 'indx':
+            assert op in LOAD_OPS or op in STORE_OPS, 'bad (zp,X) op: ' + op + ' ' + arg
+            return ['cycles += 6;']
         raise AssertionError('bad mode: ' + op + ' ' + arg)
     zp = num < 0x100
     if force_abs_arg(arg):
@@ -206,6 +217,9 @@ def cyc_pre(op, arg):
         assert op in LOAD_OPS, 'bad (zp),y op: ' + op
         return ['{ _cycpp = (uint16_t)(RD(0x%X) | ((uint16_t)RD((uint16_t)(((0x%X) + 1) & 0xFF)) << 8)); }' % (num, num),
                 'cycles += 5 + ((((_cycpp + Y) & 0xFF00) != (_cycpp & 0xFF00)) ? 1 : 0);']
+    if kind == 'indx':
+        assert op in LOAD_OPS or op in STORE_OPS, 'bad (zp,X) op: ' + op + ' ' + arg
+        return ['cycles += 6;']
     raise AssertionError('bad mode: ' + op + ' ' + arg)
 def op_len(op, arg):
     a = (arg or '').strip()

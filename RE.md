@@ -96,3 +96,51 @@ identical; then native-parity the save/load paths through the tracer.
   smoke re-proven (start600 500, walkR1 1500 wall 2260, walkL2 2600 wall
   2990, Smart 8000 wall 15276, all traps=0). Long tapes (walkR7, PitO23)
   need reruns before any claim.
+
+## 6. Banks 2/3/4 statically lifted (2026-12-02, redux only)
+
+All 8 banks now lift; gen/bank2.c (ELN 111), bank3.c (243), bank4.c
+(215). Banks 2/3/4 never execute in any tape (no palace/town reached),
+so their runtime dispatch is honest trap stubs; everything statically
+known is real lifted code. addrmap 2275 -> 2843.
+
+- Bank3 dialog dispatch is REAL: $B480 reads the $B44E word table and
+  JMP ($0002). The 10 unique table targets (B4A3 B4EE B518 B54E B560
+  B57D B592 B5AE B5B9 B5C7) were added as disasm tentries (parity held),
+  and vec-redux.txt gained `0002 3` with those targets. The 25
+  condition-check slots after B480 decoded as clean code.
+- Banks 2/4 JMP ($000E) sites (entry_967E / entry_996A) read their
+  vectors from SRAM $6EC0 (written by an indirect copy, like $6D45),
+  so targets are unknowable statically: the site groups are EXCL'd and
+  trap on first palace hit (trap-driven mining continues the doctrine).
+  Their vec lines were REMOVED, not seeded: seeding would silently
+  misroute through the lifter's global vec switch. Same-bank duplicates
+  (81F3 etc. in both bank1 and bank2, different bytes) cannot share one
+  switch case.
+- Shared-routine hazard found and fixed: E024 (fixed) JSR $83A1 flipped
+  from b6's copy to bank2's byte-different copy when bank2 lifted
+  (xresolve prefers entry_-labeled copies). All tapes run E024 with
+  bank6 mapped, so bank2's copy is EXCL'd (same doctrine as bank1's
+  83A1 EXCL). gen/bank0,1,5,6.c are byte-identical to the 5-bank lift;
+  gen/bank7.c differs by exactly that 2-line call flip. If palace-time
+  E024 paths ever diverge, suspect 83A1 bank routing first.
+- lift.py learned (zp,X) indexed-indirect (LDA/STA/ORA/AND/EOR/ADC/SBC/
+  CMP, 6 cycles, zero-page wraparound on both pointer bytes). It was
+  needed by real bank3 code (entry_9120, L9C5A tail). Previously every
+  (zp,X) in lifted banks sat inside EXCL'd regions; the new mode changes
+  no existing output (proven by byte-identical gen for banks 0/1/5/6).
+- EXCL doctrine, all unreached-bank only: overlapping trio tables and
+  phantom decodes are dropped while the ROM bytes stay readable as data
+  (bank3: 80FA-8101 814B-8154 8186-818B 90B2-911F 9120-912F 9130-973F
+  9C5A-9C6C 9CA9-9CAB; bank4: 8265-826C 834E-9942 996A-996A; bank2:
+  967E-967E + 83A1-83A1).
+- Base variant keeps the 5-bank lift: its bank3 bytes differ (dialog
+  rewrite) so the redux EXCL addresses do not transfer. Base banks 2-4
+  lift when base menu work lands.
+
+## 7. Smoke on the 8-bank build (2026-12-02, fixed 65536 tape cap)
+
+start600 500 (wall 603), walkR1 1500 (wall 2260), walkL2 2600
+(wall 2990), Smart 8000 (wall 15276), walkR7 10000 (wall 10461),
+PitO23 22000 (wall 22461): all traps=0, walls identical to the 5-bank
+runs (no behavior change from the 3 added banks).
